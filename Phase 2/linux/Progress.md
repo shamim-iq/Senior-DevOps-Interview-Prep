@@ -17,6 +17,12 @@
 - [ ] 2026-12-19 | Q07 | DNS, sockets and firewall
 - [ ] 2026-12-19 | Q08 | Cron, logs and rotation
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Shell pipelines, exit codes and safe file operations
+
 ## Pending
 
 No question issued. Next local number is Q01.

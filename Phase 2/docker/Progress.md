@@ -17,6 +17,12 @@
 - [ ] 2026-12-24 | Q07 | Registry, tags and digests
 - [ ] 2026-12-24 | Q08 | Least privilege, limits and debugging
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Compose service discovery, readiness and persistent data
+
 ## Pending
 
 No question issued. Next local number is Q01.

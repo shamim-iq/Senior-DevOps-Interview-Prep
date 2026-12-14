@@ -6,7 +6,18 @@ Start with [RAG Q01](rag/Progress.md#pending). RAG and MCP share both opening da
 
 ## Revision pace
 
-Target four focused scenarios per day, 96 total. Each numbered slot maps to one minimum aspect in its topic tracker.
+Use Phase 2 evidence alone for feedback, scores and readiness. Assess each answer independently. Compare improvement only across Phase 2 attempts.
+
+The 96 scheduled scenarios are a starting plan. Keep every important interview question. Review the checklist before each topic and add missing essentials. Ask focused follow-ups for any untested parts of a combined question. Keep them unchecked until assessed.
+
+| Availability (IST) | Core practice including feedback | Remaining time |
+|---|---|---|
+| 18 weekdays, 3 hours each | Four 35-minute slots | 40 minutes for follow-ups and review |
+| 6 weekend days, 5 to 7 hours each | Four 35-minute slots | 160 to 280 minutes for deeper scenarios, unfinished essentials, retests and breaks |
+
+Total capacity is 84 to 96 hours. Plan against 84. Weekend dates are 19, 20, 26 and 27 December and 2 and 3 January. Use spare time first for the scheduled topic, then any outstanding essentials. Keep feedback concise. Never cut coverage to meet a slot estimate.
+
+At each session check remaining work against the day's available time. Warn when reported or observed study time exceeds the budget or essential work risks missing a deadline. Do not count time away from chat as practice. Record unresolved items and actual overruns. Preserve 7 January as the finish. Only propose an extension if essential work cannot fit after reprioritizing, explain the gap and smallest extra time needed, and wait for agreement before moving dates.
 
 - 15 December covers RAG Q01 through Q03 and MCP Q01.
 - 16 December covers RAG Q04 and Q05 and MCP Q02 and Q03.

@@ -21,6 +21,13 @@
 - [ ] 2026-12-22 | Q11 | Lambda, SQS and retries
 - [ ] 2026-12-22 | Q12 | CloudWatch, CloudTrail and regional recovery
 
+## Essential checks (0/2)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Cross-account access and explicit denies
+- [ ] Backup restore drills, RPO and RTO
+
 ## Pending
 
 No question issued. Next local number is Q01.

@@ -25,6 +25,13 @@
 - [ ] 2027-01-02 | Q15 | EKS and AKS network capacity
 - [ ] 2027-01-02 | Q16 | Latency, tracing and dependency recovery
 
+## Essential checks (0/2)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] StatefulSets, DaemonSets, Jobs and CronJobs selection
+- [ ] Pod security, service accounts and least privilege
+
 ## Pending
 
 No question issued. Next local number is Q01.

@@ -21,6 +21,12 @@
 - [ ] 2026-12-27 | Q11 | Azure Monitor and Log Analytics
 - [ ] 2026-12-27 | Q12 | Regional recovery and cost
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Azure SQL recovery and private connectivity
+
 ## Pending
 
 No question issued. Next local number is Q01.

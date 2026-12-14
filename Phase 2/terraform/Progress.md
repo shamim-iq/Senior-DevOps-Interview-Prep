@@ -17,6 +17,13 @@
 - [ ] 2026-12-29 | Q07 | Resource identity and moved blocks
 - [ ] 2026-12-29 | Q08 | Dependencies and deferred lookups
 
+## Essential checks (0/2)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Provider lock files and safe upgrades
+- [ ] CI approval of the exact saved plan
+
 ## Pending
 
 No question issued. Next local number is Q01.

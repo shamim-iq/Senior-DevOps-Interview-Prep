@@ -17,6 +17,13 @@
 - [ ] 2027-01-04 | Q07 | Reusable workflows and matrices
 - [ ] 2027-01-04 | Q08 | GitOps, rollout and rollback evidence
 
+## Essential checks (0/2)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Branch protection and required checks
+- [ ] Secret handling and third-party action pinning
+
 ## Pending
 
 No question issued. Next local number is Q01.

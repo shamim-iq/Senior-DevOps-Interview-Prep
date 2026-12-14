@@ -13,6 +13,12 @@
 - [ ] 2027-01-05 | Q03 | Triggers, artifacts and test failures
 - [ ] 2027-01-05 | Q04 | Approvals, recovery and troubleshooting
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Declarative pipeline syntax, shared libraries and agent failures
+
 ## Pending
 
 No question issued. Next local number is Q01.

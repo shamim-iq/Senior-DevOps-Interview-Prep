@@ -12,6 +12,12 @@
 - [ ] 2026-12-16 | Q02 | Tool discovery, resources and RAG integration
 - [ ] 2026-12-16 | Q03 | Authorization, unsafe inputs and failure handling
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Tool schemas, transport choices and timeout handling
+
 ## Pending
 
 No question issued. Next local number is Q01.

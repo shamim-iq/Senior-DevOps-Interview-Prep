@@ -13,6 +13,12 @@
 - [ ] 2026-12-17 | Q03 | Agents, action groups and IAM
 - [ ] 2026-12-17 | Q04 | Guardrails, monitoring, latency and cost
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Model invocation throttling, retries and data protection
+
 ## Pending
 
 No question issued. Next local number is Q01.

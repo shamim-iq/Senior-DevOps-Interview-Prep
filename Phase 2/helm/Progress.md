@@ -17,6 +17,12 @@
 - [ ] 2027-01-07 | Q07 | Secrets and GitOps drift
 - [ ] 2027-01-07 | Q08 | Failed rollout and rollback
 
+## Essential checks (0/1)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Chart versioning, release history and GitOps drift
+
 ## Pending
 
 No question issued. Next local number is Q01.

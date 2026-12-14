@@ -14,6 +14,13 @@
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
+## Essential checks (0/2)
+
+Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+
+- [ ] Grounded answers when sources conflict or evidence is absent
+- [ ] Document permissions and retrieval quality measured against known answers
+
 ## Pending
 
 Q01. A teammate is taking over your S3, Bedrock Knowledge Bases, Titan, OpenSearch and Claude setup. Walk them through what happens when a document is uploaded and when a developer asks a question from the CLI. Which component handles each step, and where does MCP fit if used?
