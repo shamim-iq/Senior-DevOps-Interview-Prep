@@ -2,7 +2,7 @@
 
 Structured preparation for Senior DevOps, Platform Engineer, and SRE interviews, organized across multiple phases.
 
-`Phase 1/` contains the current preparation work. Future phases will be added as sibling directories: `Phase 2/`, `Phase 3/`, and so on.
+[Phase 2 revision calendar](Phase%202/README.md) runs from 15 December 2026 through 7 January 2027. Phase 1 is paused with its scores and pending questions preserved. Python resumes after successful completion.
 
 Each phase may cover Kubernetes, Docker, AWS, Azure, CI/CD pipelines, Terraform, Observability, Linux / Networking, Python automation, RAG, MCP, and Amazon Bedrock.
 

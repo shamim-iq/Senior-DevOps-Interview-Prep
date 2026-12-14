@@ -77,3 +77,11 @@ Never use `git reset --hard`, `git clean -fd`, or force-push unless the user exp
 6. Verify the final status and, if a push was requested and performed, the remote commit. Report any synchronization or push failure accurately; do not claim progress was saved remotely when it was not.
 
 Apply this workflow to future phases and topics as well as Kubernetes. Future changes require explicit commits and pushes; Git does not automatically synchronize files.
+
+## Phase 2 override from 15 December 2026
+
+Follow Phase 2/README.md by Asia/Calcutta date. Pause Phase 1 and daily Python until the plan is successfully completed, then resume the previous Python method. Preserve all Phase 1 pending questions. Use Phase 1 weaknesses for revision without carrying scores into Phase 2.
+
+After synchronization and before each question or continuation, remind the user of any unchecked past days and elapsed topic deadlines with unfinished work. State calendar days overdue and log overruns in the calendar. Warn before extending a block. Keep later dates fixed. Preserve unfinished questions for revision and prioritize today's scheduled topic. After the final deadline report unfinished work until completion.
+
+Use the existing interview workflow in each Phase 2 topic. Ask one scenario at a time. Maintain dated feedback, coverage, scores, pending question and independent recovery evidence. Link shared answers without duplicating scores. Integrate observability. Review each block at its deadline, even below ten attempts. Record daily completion only from evidence. Push only on explicit request.
