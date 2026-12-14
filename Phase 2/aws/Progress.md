@@ -6,13 +6,20 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/5)
+## Minimum coverage (0/12)
 
-- [ ] IAM and KMS
-- [ ] VPC and load balancing
-- [ ] EC2, ECS and EKS
-- [ ] S3, RDS and recovery
-- [ ] Monitoring and cost
+- [ ] 2026-12-20 | Q01 | IAM, federation and KMS
+- [ ] 2026-12-20 | Q02 | VPC routing, NAT and endpoints
+- [ ] 2026-12-20 | Q03 | Security groups and NACLs
+- [ ] 2026-12-20 | Q04 | EC2, ALB and Auto Scaling
+- [ ] 2026-12-21 | Q05 | Route 53 and CloudFront
+- [ ] 2026-12-21 | Q06 | S3 protection and lifecycle
+- [ ] 2026-12-21 | Q07 | EBS and EFS recovery
+- [ ] 2026-12-21 | Q08 | RDS failover and backups
+- [ ] 2026-12-22 | Q09 | ECS and ECR
+- [ ] 2026-12-22 | Q10 | EKS identity and networking
+- [ ] 2026-12-22 | Q11 | Lambda, SQS and retries
+- [ ] 2026-12-22 | Q12 | CloudWatch, CloudTrail and regional recovery
 
 ## Pending
 

@@ -4,6 +4,14 @@
 
 Start with [RAG Q01](rag/Progress.md#pending). RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
+## Revision pace
+
+Target four focused scenarios per day, 96 total. Each numbered slot maps to one minimum aspect in its topic tracker.
+
+- 15 December covers RAG Q01 through Q03 and MCP Q01.
+- 16 December covers RAG Q04 and Q05 and MCP Q02 and Q03.
+- Then follow four consecutive questions each day in the linked trackers.
+
 ## Daily record
 
 Check each day after assessed practice for the scheduled topics. Link evidence and record actual completion dates for late work. Coverage and mastery are tracked separately.

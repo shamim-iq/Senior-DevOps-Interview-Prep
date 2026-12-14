@@ -6,13 +6,16 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/5)
+## Minimum coverage (0/8)
 
-- [ ] Triggers and gates
-- [ ] Reusable workflows and matrices
-- [ ] OIDC and runners
-- [ ] Artifact promotion and rollback
-- [ ] Concurrency and failure handling
+- [ ] 2027-01-03 | Q01 | Events, jobs and dependencies
+- [ ] 2027-01-03 | Q02 | Required tests and scan gates
+- [ ] 2027-01-03 | Q03 | Artifacts, caching and digest promotion
+- [ ] 2027-01-03 | Q04 | Environment approvals and OIDC
+- [ ] 2027-01-04 | Q05 | Runner isolation and fork PRs
+- [ ] 2027-01-04 | Q06 | Concurrency and migrations
+- [ ] 2027-01-04 | Q07 | Reusable workflows and matrices
+- [ ] 2027-01-04 | Q08 | GitOps, rollout and rollback evidence
 
 ## Pending
 

@@ -6,12 +6,11 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/4)
+## Minimum coverage (0/3)
 
-- [ ] Hosts, clients and servers
-- [ ] Tools and resources
-- [ ] Authorization and safe tool use
-- [ ] RAG integration and failures
+- [ ] 2026-12-15 | Q01 | Host, client, server and request lifecycle
+- [ ] 2026-12-16 | Q02 | Tool discovery, resources and RAG integration
+- [ ] 2026-12-16 | Q03 | Authorization, unsafe inputs and failure handling
 
 ## Pending
 

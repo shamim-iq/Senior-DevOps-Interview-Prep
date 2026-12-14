@@ -6,12 +6,16 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/4)
+## Minimum coverage (0/8)
 
-- [ ] State and locking
-- [ ] Modules and environments
-- [ ] Imports, drift and moves
-- [ ] Dependencies and safe plans
+- [ ] 2026-12-28 | Q01 | Providers, aliases and versions
+- [ ] 2026-12-28 | Q02 | Modules and environment isolation
+- [ ] 2026-12-28 | Q03 | Variables, validation and secrets
+- [ ] 2026-12-28 | Q04 | Remote state, locking and interrupted apply
+- [ ] 2026-12-29 | Q05 | Plan, drift and lifecycle
+- [ ] 2026-12-29 | Q06 | Import and state reconciliation
+- [ ] 2026-12-29 | Q07 | Resource identity and moved blocks
+- [ ] 2026-12-29 | Q08 | Dependencies and deferred lookups
 
 ## Pending
 

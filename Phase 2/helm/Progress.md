@@ -6,12 +6,16 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/4)
+## Minimum coverage (0/8)
 
-- [ ] Charts and values
-- [ ] Templates and rendering
-- [ ] Dependencies and secrets
-- [ ] Upgrade failures and rollback
+- [ ] 2027-01-06 | Q01 | Chart structure and dependencies
+- [ ] 2027-01-06 | Q02 | Values and override precedence
+- [ ] 2027-01-06 | Q03 | Templates and helpers
+- [ ] 2027-01-06 | Q04 | Rendering and validation
+- [ ] 2027-01-07 | Q05 | Releases and upgrades
+- [ ] 2027-01-07 | Q06 | Hooks and migrations
+- [ ] 2027-01-07 | Q07 | Secrets and GitOps drift
+- [ ] 2027-01-07 | Q08 | Failed rollout and rollback
 
 ## Pending
 

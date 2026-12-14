@@ -6,12 +6,12 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/4)
+## Minimum coverage (0/4)
 
-- [ ] Jenkinsfile and agents
-- [ ] Credentials and permissions
-- [ ] Build failures and recovery
-- [ ] Deployment approvals
+- [ ] 2027-01-05 | Q01 | Jenkinsfile, stages and agents
+- [ ] 2027-01-05 | Q02 | Credentials and access
+- [ ] 2027-01-05 | Q03 | Triggers, artifacts and test failures
+- [ ] 2027-01-05 | Q04 | Approvals, recovery and troubleshooting
 
 ## Pending
 

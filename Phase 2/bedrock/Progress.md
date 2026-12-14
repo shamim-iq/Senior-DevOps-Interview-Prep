@@ -6,12 +6,12 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
-## Coverage (0/4)
+## Minimum coverage (0/4)
 
-- [ ] Knowledge Bases and sync
-- [ ] Models and agents
-- [ ] IAM and guardrails
-- [ ] Latency and cost
+- [ ] 2026-12-17 | Q01 | Model selection and invocation
+- [ ] 2026-12-17 | Q02 | Knowledge Bases and retrieval
+- [ ] 2026-12-17 | Q03 | Agents, action groups and IAM
+- [ ] 2026-12-17 | Q04 | Guardrails, monitoring, latency and cost
 
 ## Pending
 
