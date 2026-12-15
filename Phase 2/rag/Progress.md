@@ -4,21 +4,21 @@
 
 2026-12-15 through 2026-12-16 IST
 
-0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
+1 assessed | Average 8/10 | Subjective acceptance estimate 75% | Architecture sound, design comparison pending
 
-## Minimum coverage (0/5)
+## Minimum coverage (1/5)
 
-- [ ] 2026-12-15 | Q01 | End-to-end architecture and component ownership
+- [x] ✅ 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end architecture and component ownership
 - [ ] 2026-12-15 | Q02 | Chunk boundaries and metadata
 - [ ] 2026-12-15 | Q03 | Embeddings, vector search and reranking
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
-## Required areas (0/15)
+## Required areas (3/15)
 
 These checks detail the five scenarios. Link each assessed item to its evidence. Use brief follow-ups for missing parts, without scoring the same answer twice. Cross-link MCP and Bedrock evidence where appropriate.
 
-- [ ] Q01 | RAG fundamentals, architecture and design decisions
+- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | RAG fundamentals, architecture and design decisions
 - [ ] Q01 | RAG vs fine-tuning vs prompt engineering
 - [ ] Q02 | Ingestion, preprocessing, chunking, overlap and metadata
 - [ ] Q03 | Embeddings, dimensions, vector stores, indexing and similarity search
@@ -31,8 +31,8 @@ These checks detail the five scenarios. Link each assessed item to its evidence.
 - [ ] Q04 | Scaling, high availability, resilience and failure recovery
 - [ ] Q03 | Latency, caching, token consumption and cost
 - [ ] Q03 | Conceptual choice among Adaptive, Corrective, Agentic and Graph RAG
-- [ ] Q01 | Bedrock Knowledge Bases, MCP integration and a practical DevOps use case
-- [ ] Q01 | End-to-end project ownership, alternatives and trade-offs
+- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | Bedrock Knowledge Bases, MCP integration and a practical DevOps use case
+- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end project ownership, alternatives and trade-offs
 
 ## Interview calibration
 
@@ -42,7 +42,7 @@ Supplement the course when needed with [Bedrock retrieval](https://docs.aws.amaz
 
 ## Reading before each question
 
-Q01 reading completed on 15 December 2026. Awaiting the answer. Before each RAG question, share the relevant links from [Theory](https://github.com/shamim-iq/RAG-Course/tree/main/Theory) and wait for the user to finish. Reading alone does not count as an attempt.
+Q01 reading completed on 15 December 2026. First attempt assessed. Before each RAG question, share the relevant links from [Theory](https://github.com/shamim-iq/RAG-Course/tree/main/Theory) and wait for the user to finish. Reading alone does not count as an attempt.
 
 - Q01. 00_start_here_rag_fundamentals.md sections 1-3 and 8-11, then 05_aws_bedrock_knowledge_bases.md first three sections and managed responsibilities. Optional 00_chunk_storage_demo.md.
 - Q02. 02_document_processing_and_chunking.md and 02_choosing_a_chunking_strategy.md.
@@ -52,7 +52,7 @@ Q01 reading completed on 15 December 2026. Awaiting the answer. Before each RAG 
 
 ## Pending
 
-Q01. Start with the business need and why RAG was chosen over prompt engineering alone or fine-tuning. Distinguish personal implementation from managed behavior and proposed alternatives. A teammate is taking over your S3, Bedrock Knowledge Bases, Titan, OpenSearch and Claude setup. Walk them through what happens when a document is uploaded and when a developer asks a question from the CLI. Which component handles each step, and where does MCP fit if used?
+Q01 follow-up. Runbooks change weekly, but the team also wants every answer in a fixed incident-response format. What would you use for each requirement, and when would fine-tuning justify its cost?
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
@@ -60,8 +60,10 @@ Reserved for Q04 after the restart requested on 15 December (unattempted). An up
 
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
+| 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | 8/10 | 75% | First attempt |
 
 ## Revision
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+- [ ] Q01 | Confirm actual runtime call, model versus agent and MCP responsibilities.

@@ -31,3 +31,7 @@ No question issued. Next local number is Q01.
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+
+## Related evidence
+
+[RAG Q01](../rag/questions/Q01-bedrock-runbooks.md) covered the runbook architecture and proposed tool integration. Clarify model, agent and tool responsibilities during dedicated practice. Separate score N/A.
