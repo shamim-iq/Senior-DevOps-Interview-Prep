@@ -14,16 +14,35 @@
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
-## Essential checks (0/2)
+## Required areas (0/15)
 
-Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
+These checks detail the five scenarios. Link each assessed item to its evidence. Use brief follow-ups for missing parts, without scoring the same answer twice. Cross-link MCP and Bedrock evidence where appropriate.
 
-- [ ] Grounded answers when sources conflict or evidence is absent
-- [ ] Document permissions and retrieval quality measured against known answers
+- [ ] Q01 | RAG fundamentals, architecture and design decisions
+- [ ] Q01 | RAG vs fine-tuning vs prompt engineering
+- [ ] Q02 | Ingestion, preprocessing, chunking, overlap and metadata
+- [ ] Q03 | Embeddings, dimensions, vector stores, indexing and similarity search
+- [ ] Q03 | Semantic, keyword and hybrid search, Top-K, thresholds, bi-encoders, cross-encoders and reranking
+- [ ] Q05 | Authentication, authorization, IAM, document isolation, guardrails and prompt injection
+- [ ] Q05 | Grounding, hallucination prevention, attribution, conflicting or missing evidence
+- [ ] Q05 | Known-answer tests and RAGAS faithfulness, answer relevancy, context precision and recall
+- [ ] Q04 | CI/CD, incremental ingestion, versioning, synchronization and rollback
+- [ ] Q04 | Monitoring, logging, tracing, alerting and production diagnosis
+- [ ] Q04 | Scaling, high availability, resilience and failure recovery
+- [ ] Q03 | Latency, caching, token consumption and cost
+- [ ] Q03 | Conceptual choice among Adaptive, Corrective, Agentic and Graph RAG
+- [ ] Q01 | Bedrock Knowledge Bases, MCP integration and a practical DevOps use case
+- [ ] Q01 | End-to-end project ownership, alternatives and trade-offs
+
+## Interview calibration
+
+A [4.5-year DevOps/SRE candidate](https://medium.com/@rssrivastavarohan/interview-experience-of-booking-com-c0cb116ed2f4) describes AWS security and incident simulations. A [Siemens DevOps candidate](https://medium.com/@sre-devops-interview/siemens-devops-engineer-interview-experience-questions-fd39d76101d2) describes fundamentals and implementation questions. The latter's tenure is unconfirmed. These self-reports inform style and depth only. Neither establishes RAG question frequency.
+
+Supplement the course when needed with [Bedrock retrieval](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html), [MCP architecture](https://modelcontextprotocol.io/docs/learn/architecture), [RAGAS metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) and [prompt attack filters](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-prompt-attack.html). For missing topics give a short conceptual refresher before the relevant follow-up.
 
 ## Reading before each question
 
-Pause Q01 for revision. Before each RAG question, share the relevant links from [Theory](https://github.com/shamim-iq/RAG-Course/tree/main/Theory) and wait for the user to finish. Reading alone does not count as an attempt.
+Q01 reading completed on 15 December 2026. Awaiting the answer. Before each RAG question, share the relevant links from [Theory](https://github.com/shamim-iq/RAG-Course/tree/main/Theory) and wait for the user to finish. Reading alone does not count as an attempt.
 
 - Q01. 00_start_here_rag_fundamentals.md sections 1-3 and 8-11, then 05_aws_bedrock_knowledge_bases.md first three sections and managed responsibilities. Optional 00_chunk_storage_demo.md.
 - Q02. 02_document_processing_and_chunking.md and 02_choosing_a_chunking_strategy.md.
@@ -33,7 +52,7 @@ Pause Q01 for revision. Before each RAG question, share the relevant links from 
 
 ## Pending
 
-Q01. A teammate is taking over your S3, Bedrock Knowledge Bases, Titan, OpenSearch and Claude setup. Walk them through what happens when a document is uploaded and when a developer asks a question from the CLI. Which component handles each step, and where does MCP fit if used?
+Q01. Start with the business need and why RAG was chosen over prompt engineering alone or fine-tuning. Distinguish personal implementation from managed behavior and proposed alternatives. A teammate is taking over your S3, Bedrock Knowledge Bases, Titan, OpenSearch and Claude setup. Walk them through what happens when a document is uploaded and when a developer asks a question from the CLI. Which component handles each step, and where does MCP fit if used?
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
