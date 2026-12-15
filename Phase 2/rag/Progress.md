@@ -21,6 +21,16 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 - [ ] Grounded answers when sources conflict or evidence is absent
 - [ ] Document permissions and retrieval quality measured against known answers
 
+## Reading before each question
+
+Pause Q01 for revision. Before each RAG question, share the relevant links from [Theory](https://github.com/shamim-iq/RAG-Course/tree/main/Theory) and wait for the user to finish. Reading alone does not count as an attempt.
+
+- Q01. 00_start_here_rag_fundamentals.md sections 1-3 and 8-11, then 05_aws_bedrock_knowledge_bases.md first three sections and managed responsibilities. Optional 00_chunk_storage_demo.md.
+- Q02. 02_document_processing_and_chunking.md and 02_choosing_a_chunking_strategy.md.
+- Q03. 03_retrieval_methods.md and 04_scoring_and_reranking.md.
+- Q04. 05_aws_bedrock_knowledge_bases.md and bedrock-rag-security/01-bedrock-knowledge-base.md.
+- Q05. 06_evals_and_groundedness.md and bedrock-rag-security/03-document-level-authorization.md.
+
 ## Pending
 
 Q01. A teammate is taking over your S3, Bedrock Knowledge Bases, Titan, OpenSearch and Claude setup. Walk them through what happens when a document is uploaded and when a developer asks a question from the CLI. Which component handles each step, and where does MCP fit if used?
