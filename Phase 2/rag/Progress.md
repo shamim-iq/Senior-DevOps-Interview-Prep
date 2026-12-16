@@ -4,22 +4,22 @@
 
 2026-12-15 through 2026-12-16 IST
 
-1 assessed | Average 8/10 | Subjective acceptance estimate 75% | Architecture sound, design comparison pending
+1 main question and 1 follow-up | Main average 8/10 | Subjective acceptance estimate 75% | Architecture sound, design comparison needs retest
 
 ## Minimum coverage (1/5)
 
-- [x] ✅ 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end architecture and component ownership
+- [x] âœ… 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end architecture and component ownership
 - [ ] 2026-12-15 | Q02 | Chunk boundaries and metadata
 - [ ] 2026-12-15 | Q03 | Embeddings, vector search and reranking
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
-## Required areas (3/15)
+## Required areas (4/15)
 
 These checks detail the five scenarios. Link each assessed item to its evidence. Use brief follow-ups for missing parts, without scoring the same answer twice. Cross-link MCP and Bedrock evidence where appropriate.
 
-- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | RAG fundamentals, architecture and design decisions
-- [ ] Q01 | RAG vs fine-tuning vs prompt engineering
+- [x] âœ… [Q01](questions/Q01-bedrock-runbooks.md) | RAG fundamentals, architecture and design decisions
+- [x] ✅ [Q01.1](questions/Q01.1-runbook-format.md) | RAG vs fine-tuning vs prompt engineering
 - [ ] Q02 | Ingestion, preprocessing, chunking, overlap and metadata
 - [ ] Q03 | Embeddings, dimensions, vector stores, indexing and similarity search
 - [ ] Q03 | Semantic, keyword and hybrid search, Top-K, thresholds, bi-encoders, cross-encoders and reranking
@@ -31,8 +31,8 @@ These checks detail the five scenarios. Link each assessed item to its evidence.
 - [ ] Q04 | Scaling, high availability, resilience and failure recovery
 - [ ] Q03 | Latency, caching, token consumption and cost
 - [ ] Q03 | Conceptual choice among Adaptive, Corrective, Agentic and Graph RAG
-- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | Bedrock Knowledge Bases, MCP integration and a practical DevOps use case
-- [x] ✅ [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end project ownership, alternatives and trade-offs
+- [x] âœ… [Q01](questions/Q01-bedrock-runbooks.md) | Bedrock Knowledge Bases, MCP integration and a practical DevOps use case
+- [x] âœ… [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end project ownership, alternatives and trade-offs
 
 ## Interview calibration
 
@@ -52,7 +52,7 @@ Q01 reading completed on 15 December 2026. First attempt assessed. Before each R
 
 ## Pending
 
-Q01 follow-up. Runbooks change weekly, but the team also wants every answer in a fixed incident-response format. What would you use for each requirement, and when would fine-tuning justify its cost?
+Q02 reading pending. A runbook warning and the procedure it qualifies are retrieved separately. How would you investigate, redesign chunking and verify the change?
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
@@ -61,9 +61,13 @@ Reserved for Q04 after the restart requested on 15 December (unattempted). An up
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
 | 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | 8/10 | 75% | First attempt |
+| 2026-12-16 | [Q01.1](questions/Q01.1-runbook-format.md) | 6.5/10 | 60% | Coached follow-up, partial recovery |
+
+Both attempts average 7.25/10 and 67.5% subjective acceptance.
 
 ## Revision
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
 - [ ] Q01 | Confirm actual runtime call, model versus agent and MCP responsibilities.
+- [ ] Retest application instructions, freshness and fine-tuning criteria independently.
