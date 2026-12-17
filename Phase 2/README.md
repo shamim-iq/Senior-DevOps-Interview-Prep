@@ -56,6 +56,7 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 
 | Topic | Due | Days overdue | Remaining work | Finished |
 |---|---|---|---|---|
+| RAG and MCP | 16 Dec 2026 | 1 as of 17 Dec | RAG Q02-Q05 and MCP Q01-Q03. Bedrock stays on schedule. | Open |
 
 ## Final review
 

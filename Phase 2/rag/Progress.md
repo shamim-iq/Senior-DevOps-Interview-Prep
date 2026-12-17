@@ -52,7 +52,7 @@ Q01 reading completed on 15 December 2026. First attempt assessed. Before each R
 
 ## Pending
 
-Q02 reading pending. A runbook warning and the procedure it qualifies are retrieved separately. How would you investigate, redesign chunking and verify the change?
+Q02 reading confirmed 17 December. Awaiting answer. A runbook warning and the procedure it qualifies are retrieved separately. How would you investigate, redesign chunking and verify the change?
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
