@@ -4,25 +4,25 @@
 
 2026-12-15 through 2026-12-16 IST
 
-2 main questions and 1 follow-up | Main average 7.75/10 | Subjective acceptance estimate 72.5% | Architecture sound, design comparison needs retest
+3 main questions and 1 follow-up | Main average 7.83/10 | Subjective acceptance estimate 73.3% | Architecture sound, design comparison needs retest
 
-## Minimum coverage (2/5)
+## Minimum coverage (3/5)
 
 - [x] âœ… 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end architecture and component ownership
 - [x] ✅ 2026-12-15 | [Q02](questions/Q02-runbook-chunking.md) | Chunk boundaries and metadata
-- [ ] 2026-12-15 | Q03 | Embeddings, vector search and reranking
+- [x] ✅ 2026-12-15 | [Q03](questions/Q03-hybrid-retrieval.md) | Embeddings, vector search and reranking
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
-## Required areas (5/15)
+## Required areas (7/15)
 
 These checks detail the five scenarios. Link each assessed item to its evidence. Use brief follow-ups for missing parts, without scoring the same answer twice. Cross-link MCP and Bedrock evidence where appropriate.
 
 - [x] âœ… [Q01](questions/Q01-bedrock-runbooks.md) | RAG fundamentals, architecture and design decisions
 - [x] ✅ [Q01.1](questions/Q01.1-runbook-format.md) | RAG vs fine-tuning vs prompt engineering
 - [x] ✅ [Q02](questions/Q02-runbook-chunking.md) | Ingestion, preprocessing, chunking, overlap and metadata
-- [ ] Q03 | Embeddings, dimensions, vector stores, indexing and similarity search
-- [ ] Q03 | Semantic, keyword and hybrid search, Top-K, thresholds, bi-encoders, cross-encoders and reranking
+- [x] ✅ [Q03](questions/Q03-hybrid-retrieval.md) | Embeddings, dimensions, vector stores, indexing and similarity search
+- [x] ✅ [Q03](questions/Q03-hybrid-retrieval.md) | Semantic, keyword and hybrid search, Top-K, thresholds, bi-encoders, cross-encoders and reranking
 - [ ] Q05 | Authentication, authorization, IAM, document isolation, guardrails and prompt injection
 - [ ] Q05 | Grounding, hallucination prevention, attribution, conflicting or missing evidence
 - [ ] Q05 | Known-answer tests and RAGAS faithfulness, answer relevancy, context precision and recall
@@ -52,7 +52,7 @@ Q01 reading completed on 15 December 2026. First attempt assessed. Before each R
 
 ## Pending
 
-Q03 reading pending. An exact error code retrieves unrelated runbooks while paraphrased queries work. How would you investigate, improve and measure retrieval within budget?
+Q03.1. Hybrid search improves code hits from 12/20 to 19/20, but paraphrase hits fall from 19/20 to 14/20. Would you roll out globally? How would you test a safer alternative within latency and cost limits? Keep caching and RAG variants open for separate coverage.
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
@@ -63,8 +63,9 @@ Reserved for Q04 after the restart requested on 15 December (unattempted). An up
 | 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | 8/10 | 75% | First attempt |
 | 2026-12-16 | [Q01.1](questions/Q01.1-runbook-format.md) | 6.5/10 | 60% | Coached follow-up, partial recovery |
 | 2026-12-19 | [Q02](questions/Q02-runbook-chunking.md) | 7.5/10 | 70% | Validation needs retest |
+| 2026-12-19 | [Q03](questions/Q03-hybrid-retrieval.md) | 8/10 | 75% | Verification gap persists |
 
-All three attempts average 7.33/10 and 68.3% subjective acceptance.
+All four attempts average 7.5/10 and 70% subjective acceptance.
 
 ## Revision
 
@@ -73,3 +74,4 @@ All three attempts average 7.33/10 and 68.3% subjective acceptance.
 - [ ] Q01 | Confirm actual runtime call, model versus agent and MCP responsibilities.
 - [ ] Retest application instructions, freshness and fine-tuning criteria independently.
 - [ ] Q02 | Retest extraction, parent boundaries and measured warning recovery independently.
+- [ ] Q03 | Retest ranked retrieval evidence, dimensions and score cutoffs.
