@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-Active on 19 December 2026: [MCP Q01](mcp/Progress.md#pending). [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+Active on 19 December 2026 is [Linux Q01](linux/Progress.md#pending). [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 
