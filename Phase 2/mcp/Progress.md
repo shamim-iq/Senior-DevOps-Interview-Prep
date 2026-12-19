@@ -20,7 +20,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-No question issued. Next local number is Q01.
+Q01. An on-call engineer asks an AI desktop assistant to find a runbook through an MCP server backed by Bedrock Knowledge Bases. Walk through the request and response, identify the host, client and server, and explain where the model fits.
 
 ## Attempts
 

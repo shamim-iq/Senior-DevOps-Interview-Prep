@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-Start with [RAG Q01](rag/Progress.md#pending). RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+Active on 19 December 2026: [MCP Q01](mcp/Progress.md#pending). [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 

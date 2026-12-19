@@ -17,3 +17,7 @@ Credit for boundary loss, rejecting the blanket size increase, parent-child retr
 ## 19 December 2026 | [Q03](questions/Q03-hybrid-retrieval.md) | 8/10 | 75% subjective estimate
 
 Strong hybrid search choice, re-embedding awareness and cost judgment. Deduct 0.5 for missing dimension meaning, 0.5 for conflating scoring with selection and 1 for no measured retrieval comparison. Q02 cost awareness retained. Retrieval verification still needs practice.
+
+## Interim review | 19 December 2026
+
+Paused at Q03.1. Main average 7.83/10 across Q01 to Q03, 7.5/10 including Q01.1. Seven of fifteen areas assessed. Strong on Bedrock ingestion, chunk boundaries, hybrid retrieval and cost trade-offs. Q02 and Q03 both need measurable retrieval checks. Retest application prompts versus fine-tuning and distinguish retrieval from generation. Production readiness remains open pending security, evaluation and recovery scenarios.

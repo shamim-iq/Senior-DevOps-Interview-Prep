@@ -50,7 +50,7 @@ Q01 reading completed on 15 December 2026. First attempt assessed. Before each R
 - Q04. 05_aws_bedrock_knowledge_bases.md and bedrock-rag-security/01-bedrock-knowledge-base.md.
 - Q05. 06_evals_and_groundedness.md and bedrock-rag-security/03-document-level-authorization.md.
 
-## Pending
+## Paused 19 December 2026 | Resume here after MCP when requested
 
 Q03.1. Hybrid search improves code hits from 12/20 to 19/20, but paraphrase hits fall from 19/20 to 14/20. Would you roll out globally? How would you test a safer alternative within latency and cost limits? Keep caching and RAG variants open for separate coverage.
 
