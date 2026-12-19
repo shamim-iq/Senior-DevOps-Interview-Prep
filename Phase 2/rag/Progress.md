@@ -4,23 +4,23 @@
 
 2026-12-15 through 2026-12-16 IST
 
-1 main question and 1 follow-up | Main average 8/10 | Subjective acceptance estimate 75% | Architecture sound, design comparison needs retest
+2 main questions and 1 follow-up | Main average 7.75/10 | Subjective acceptance estimate 72.5% | Architecture sound, design comparison needs retest
 
-## Minimum coverage (1/5)
+## Minimum coverage (2/5)
 
 - [x] âœ… 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | End-to-end architecture and component ownership
-- [ ] 2026-12-15 | Q02 | Chunk boundaries and metadata
+- [x] ✅ 2026-12-15 | [Q02](questions/Q02-runbook-chunking.md) | Chunk boundaries and metadata
 - [ ] 2026-12-15 | Q03 | Embeddings, vector search and reranking
 - [ ] 2026-12-16 | Q04 | Stale document diagnosis and synchronization
 - [ ] 2026-12-16 | Q05 | Grounding, evaluation and access isolation
 
-## Required areas (4/15)
+## Required areas (5/15)
 
 These checks detail the five scenarios. Link each assessed item to its evidence. Use brief follow-ups for missing parts, without scoring the same answer twice. Cross-link MCP and Bedrock evidence where appropriate.
 
 - [x] âœ… [Q01](questions/Q01-bedrock-runbooks.md) | RAG fundamentals, architecture and design decisions
 - [x] ✅ [Q01.1](questions/Q01.1-runbook-format.md) | RAG vs fine-tuning vs prompt engineering
-- [ ] Q02 | Ingestion, preprocessing, chunking, overlap and metadata
+- [x] ✅ [Q02](questions/Q02-runbook-chunking.md) | Ingestion, preprocessing, chunking, overlap and metadata
 - [ ] Q03 | Embeddings, dimensions, vector stores, indexing and similarity search
 - [ ] Q03 | Semantic, keyword and hybrid search, Top-K, thresholds, bi-encoders, cross-encoders and reranking
 - [ ] Q05 | Authentication, authorization, IAM, document isolation, guardrails and prompt injection
@@ -52,7 +52,7 @@ Q01 reading completed on 15 December 2026. First attempt assessed. Before each R
 
 ## Pending
 
-Q02 reading confirmed 17 December. Awaiting answer. A runbook warning and the procedure it qualifies are retrieved separately. How would you investigate, redesign chunking and verify the change?
+Q03 reading pending. An exact error code retrieves unrelated runbooks while paraphrased queries work. How would you investigate, improve and measure retrieval within budget?
 
 Reserved for Q04 after the restart requested on 15 December (unattempted). An updated runbook is in S3, but a Bedrock assistant accessed through an MCP tool still returns old instructions. How would you isolate the cause and verify recovery?
 
@@ -62,8 +62,9 @@ Reserved for Q04 after the restart requested on 15 December (unattempted). An up
 |---|---|---|---|---|
 | 2026-12-15 | [Q01](questions/Q01-bedrock-runbooks.md) | 8/10 | 75% | First attempt |
 | 2026-12-16 | [Q01.1](questions/Q01.1-runbook-format.md) | 6.5/10 | 60% | Coached follow-up, partial recovery |
+| 2026-12-19 | [Q02](questions/Q02-runbook-chunking.md) | 7.5/10 | 70% | Validation needs retest |
 
-Both attempts average 7.25/10 and 67.5% subjective acceptance.
+All three attempts average 7.33/10 and 68.3% subjective acceptance.
 
 ## Revision
 
@@ -71,3 +72,4 @@ Both attempts average 7.25/10 and 67.5% subjective acceptance.
 - [ ] Review readiness and remaining gaps at the deadline
 - [ ] Q01 | Confirm actual runtime call, model versus agent and MCP responsibilities.
 - [ ] Retest application instructions, freshness and fine-tuning criteria independently.
+- [ ] Q02 | Retest extraction, parent boundaries and measured warning recovery independently.

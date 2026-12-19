@@ -56,7 +56,9 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 
 | Topic | Due | Days overdue | Remaining work | Finished |
 |---|---|---|---|---|
-| RAG and MCP | 16 Dec 2026 | 1 as of 17 Dec | RAG Q02-Q05 and MCP Q01-Q03. Bedrock stays on schedule. | Open |
+| RAG and MCP | 16 Dec 2026 | 3 as of 19 Dec | RAG Q02 assessed 19 Dec. RAG Q03-Q05 and MCP Q01-Q03 remain. | Open |
+| Bedrock | 17 Dec | 2 as of 19 Dec | Q01-Q04 | Open |
+| Linux first day | 18 Dec | 1 as of 19 Dec | Q01-Q04 carried into final Linux day | Open |
 
 ## Final review
 
