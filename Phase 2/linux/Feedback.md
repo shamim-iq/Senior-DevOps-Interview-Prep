@@ -10,3 +10,7 @@ Correct late-mount hypothesis, rejection of a fixed delay, final mount dependenc
 ## 21 December 2026 | [Q02](questions/Q02-ssh-key-rejection.md) | 6/10 | 55% subjective estimate
 
 Credit for rejecting root/password access, preserving the admin session, checking logs and suspecting authorized_keys. Deductions cover treating a stopped service as the leading cause (1.5), missing client key and hardening policy checks (1), unspecified ownership and modes (1), and missing a fresh login test (0.5). Groups, sudo scope and path traversal still need assessment.
+
+## 21 December 2026 | [Q03](questions/Q03-payment-worker.md) | 6.5/10 | 60% subjective estimate
+
+Credit for PID/PPID, all three state names, zombie exit status, delayed kill in D, signal intent, niceness direction and rejecting blind restart. Deduct 1 for claiming SIGKILL removes zombies, 0.5 for inferring shortages from S, 0.5 for missing targeted wait evidence and 1.5 for missing duplicate-safe recovery and verification. No separate syntax deduction.

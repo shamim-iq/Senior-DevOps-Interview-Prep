@@ -4,13 +4,13 @@
 
 2026-12-18 through 2026-12-19 IST
 
-2 assessed | Average 6.5/10 | Subjective acceptance estimate 60% | Mount safety and SSH recovery need retesting
+3 assessed | Average 6.5/10 | Subjective acceptance estimate 60% | Recovery verification needs retesting
 
-## Minimum coverage (2/8)
+## Minimum coverage (3/8)
 
 - [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
 - [x] ✅ 2026-12-18 | [Q02](questions/Q02-ssh-key-rejection.md) | Users, permissions and SSH
-- [ ] 2026-12-18 | Q03 | Processes, signals and scheduling
+- [x] ✅ 2026-12-18 | [Q03](questions/Q03-payment-worker.md) | Processes, signals and scheduling
 - [ ] 2026-12-18 | Q04 | CPU load and I/O waits
 - [ ] 2026-12-19 | Q05 | Memory pressure and OOM
 - [ ] 2026-12-19 | Q06 | Disk usage, inodes and open files
@@ -38,7 +38,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q03. A worker managed by systemd stops processing jobs. Its parent shows S, one child shows D and another Z. A teammate suggests killing all three and starting a second worker. How would you diagnose the states and recover without duplicate processing?
+Q04. An eight-vCPU instance has a load average of 24, 70% CPU idle and rising request latency. How would you distinguish CPU contention from local disk or network storage waits and verify recovery?
 
 ## Attempts
 
@@ -46,6 +46,7 @@ Q03. A worker managed by systemd stops processing jobs. Its parent shows S, one 
 |---|---|---|---|---|
 | 2026-12-21 | [Q01](questions/Q01-boot-mount-order.md) | 7/10 | 65% | First attempt |
 | 2026-12-21 | [Q02](questions/Q02-ssh-key-rejection.md) | 6/10 | 55% | First attempt |
+| 2026-12-21 | [Q03](questions/Q03-payment-worker.md) | 6.5/10 | 60% | First attempt |
 
 ## Revision
 
@@ -53,3 +54,4 @@ Q03. A worker managed by systemd stops processing jobs. Its parent shows S, one 
 - [ ] Review readiness and remaining gaps at the deadline
 - [ ] Q01 | Verify filesystem identity, boot ordering and safe behavior when storage is absent.
 - [ ] Q02 | Interpret key rejection, check group policy and modes, verify independent login.
+- [ ] Q03 | Retest zombie handling and safe payment recovery. Process limits remain unassessed.
