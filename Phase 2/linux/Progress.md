@@ -4,14 +4,14 @@
 
 2026-12-18 through 2026-12-19 IST
 
-3 assessed | Average 6.5/10 | Subjective acceptance estimate 60% | Recovery verification needs retesting
+4 assessed | Average 6.375/10 | Subjective acceptance estimate 58.75% | Recovery verification needs retesting
 
-## Minimum coverage (3/8)
+## Minimum coverage (4/8)
 
 - [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
 - [x] ✅ 2026-12-18 | [Q02](questions/Q02-ssh-key-rejection.md) | Users, permissions and SSH
 - [x] ✅ 2026-12-18 | [Q03](questions/Q03-payment-worker.md) | Processes, signals and scheduling
-- [ ] 2026-12-18 | Q04 | CPU load and I/O waits
+- [x] ✅ 2026-12-18 | [Q04](questions/Q04-load-ebs-nfs.md) | CPU load and I/O waits
 - [ ] 2026-12-19 | Q05 | Memory pressure and OOM
 - [ ] 2026-12-19 | Q06 | Disk usage, inodes and open files
 - [ ] 2026-12-19 | Q07 | DNS, sockets and firewall
@@ -38,7 +38,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q04. An eight-vCPU instance has a load average of 24, 70% CPU idle and rising request latency. How would you distinguish CPU contention from local disk or network storage waits and verify recovery?
+Q05. A systemd API restarts under peak traffic. The host has little free RAM but substantial available memory. A teammate suggests dropping caches. How would you distinguish a service memory limit, host OOM and an unrelated crash, recover and verify?
 
 ## Attempts
 
@@ -47,6 +47,7 @@ Q04. An eight-vCPU instance has a load average of 24, 70% CPU idle and rising re
 | 2026-12-21 | [Q01](questions/Q01-boot-mount-order.md) | 7/10 | 65% | First attempt |
 | 2026-12-21 | [Q02](questions/Q02-ssh-key-rejection.md) | 6/10 | 55% | First attempt |
 | 2026-12-21 | [Q03](questions/Q03-payment-worker.md) | 6.5/10 | 60% | First attempt |
+| 2026-12-21 | [Q04](questions/Q04-load-ebs-nfs.md) | 6/10 | 55% | First attempt |
 
 ## Revision
 
@@ -55,3 +56,4 @@ Q04. An eight-vCPU instance has a load average of 24, 70% CPU idle and rising re
 - [ ] Q01 | Verify filesystem identity, boot ordering and safe behavior when storage is absent.
 - [ ] Q02 | Interpret key rejection, check group policy and modes, verify independent login.
 - [ ] Q03 | Retest zombie handling and safe payment recovery. Process limits remain unassessed.
+- [ ] Q04 | Retest load, b versus wa and EBS versus NFS under comparable traffic.

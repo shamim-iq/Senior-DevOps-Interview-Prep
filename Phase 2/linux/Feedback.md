@@ -14,3 +14,7 @@ Credit for rejecting root/password access, preserving the admin session, checkin
 ## 21 December 2026 | [Q03](questions/Q03-payment-worker.md) | 6.5/10 | 60% subjective estimate
 
 Credit for PID/PPID, all three state names, zombie exit status, delayed kill in D, signal intent, niceness direction and rejecting blind restart. Deduct 1 for claiming SIGKILL removes zombies, 0.5 for inferring shortages from S, 0.5 for missing targeted wait evidence and 1.5 for missing duplicate-safe recovery and verification. No separate syntax deduction.
+
+## 21 December 2026 | [Q04](questions/Q04-load-ebs-nfs.md) | 6/10 | 55% subjective estimate
+
+Credit for the three windows, recognizing I/O waits, rejecting CPU scaling and renice, naming iostat and checking application latency. Deduct 1 for CPU-only load and counting tasks with wa, 1.5 for missing NFS evidence and incomplete device diagnosis, 1 for proposing cleanup without capacity evidence and 0.5 for incomplete recovery checks. No syntax penalty.

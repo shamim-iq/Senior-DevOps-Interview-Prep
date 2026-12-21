@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-Active on 21 December 2026 is [Linux Q04](linux/Progress.md#pending). [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+Active on 21 December 2026 is [Linux Q05](linux/Progress.md#pending). [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 
@@ -30,7 +30,7 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 - [ ] 2026-12-15 | [RAG](rag/Progress.md) and [MCP](mcp/Progress.md)
 - [ ] 2026-12-16 | [RAG](rag/Progress.md) and [MCP](mcp/Progress.md)
 - [ ] 2026-12-17 | [Amazon Bedrock](bedrock/Progress.md)
-- [ ] 2026-12-18 | [Linux](linux/Progress.md)
+- [x] 2026-12-18 | [Linux Q01-Q04](linux/Progress.md#attempts) completed 21 December
 - [ ] 2026-12-19 | [Linux](linux/Progress.md)
 - [ ] 2026-12-20 | [AWS](aws/Progress.md)
 - [ ] 2026-12-21 | [AWS](aws/Progress.md)
@@ -58,7 +58,7 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 |---|---|---|---|---|
 | RAG and MCP | 16 Dec 2026 | 5 as of 21 Dec | RAG Q02 and Q03 assessed 19 Dec. RAG Q03.1, Q04-Q05 and MCP Q01-Q03 remain. | Open |
 | Bedrock | 17 Dec | 4 as of 21 Dec | Q01-Q04 | Open |
-| Linux | 19 Dec | 2 as of 21 Dec | Q01 through Q03 assessed 21 Dec. Q04-Q08 remain | Open |
+| Linux | 19 Dec | 2 as of 21 Dec | Q01 through Q04 assessed 21 Dec. Q05-Q08 remain | Open |
 | AWS first day | 20 Dec | 1 as of 21 Dec | First four scenarios pending | Open |
 
 ## Final review
