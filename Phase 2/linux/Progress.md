@@ -4,11 +4,11 @@
 
 2026-12-18 through 2026-12-19 IST
 
-0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
+1 assessed | Average 7/10 | Subjective acceptance estimate 65% | Mount safety needs retesting
 
-## Minimum coverage (0/8)
+## Minimum coverage (1/8)
 
-- [ ] 2026-12-18 | Q01 | Boot, mounts and systemd
+- [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
 - [ ] 2026-12-18 | Q02 | Users, permissions and SSH
 - [ ] 2026-12-18 | Q03 | Processes, signals and scheduling
 - [ ] 2026-12-18 | Q04 | CPU load and I/O waits
@@ -23,11 +23,11 @@ Q01 through Q04 carried over from 18 December. Budget 25 minutes per scenario in
 
 Ask one incident at a time. Use short command outputs to test interpretation. Score the diagnosis, supporting evidence, safe mitigation and proof of recovery. Keep shell work practical. Use Phase 2 evidence alone. At the end report averages, unchecked items, retest results and readiness.
 
-## Essential checks (0/8)
+## Essential checks (1/8)
 
 Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
 
-- [ ] Q01 | Reboot failure, boot stages, persistent mounts, filesystem identity and service ordering
+- [x] ✅ [Q01](questions/Q01-boot-mount-order.md) | Reboot failure, boot stages, persistent mounts, filesystem identity and service ordering
 - [ ] Q02 | SSH key rejection, ownership, directory traversal, groups, sudo and access recovery
 - [ ] Q03 | Stuck worker, process states, parent and child processes, signals, priority and limits
 - [ ] Q04 | High latency with spare CPU, load per core, blocked tasks, disk and network storage
@@ -38,14 +38,16 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q01. After an EC2 reboot, SSH works but the orders service failed at startup. Its journal shows that /data/orders was missing. Ten minutes later the files are visible and a manual service restart succeeds. How would you establish what happened during boot, protect the data, and verify a permanent fix before rebooting the rest of the fleet?
+Q02. After a hardening rollout, an engineer gets Permission denied (publickey) on one EC2 instance. Another administrator still has an open session. How would you diagnose and restore access safely without enabling root passwords?
 
 ## Attempts
 
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
+| 2026-12-21 | [Q01](questions/Q01-boot-mount-order.md) | 7/10 | 65% | First attempt |
 
 ## Revision
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+- [ ] Q01 | Verify filesystem identity, boot ordering and safe behavior when storage is absent.
