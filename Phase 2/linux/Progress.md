@@ -4,12 +4,12 @@
 
 2026-12-18 through 2026-12-19 IST
 
-1 assessed | Average 7/10 | Subjective acceptance estimate 65% | Mount safety needs retesting
+2 assessed | Average 6.5/10 | Subjective acceptance estimate 60% | Mount safety and SSH recovery need retesting
 
-## Minimum coverage (1/8)
+## Minimum coverage (2/8)
 
 - [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
-- [ ] 2026-12-18 | Q02 | Users, permissions and SSH
+- [x] ✅ 2026-12-18 | [Q02](questions/Q02-ssh-key-rejection.md) | Users, permissions and SSH
 - [ ] 2026-12-18 | Q03 | Processes, signals and scheduling
 - [ ] 2026-12-18 | Q04 | CPU load and I/O waits
 - [ ] 2026-12-19 | Q05 | Memory pressure and OOM
@@ -38,16 +38,18 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q02. After a hardening rollout, an engineer gets Permission denied (publickey) on one EC2 instance. Another administrator still has an open session. How would you diagnose and restore access safely without enabling root passwords?
+Q03. A worker managed by systemd stops processing jobs. Its parent shows S, one child shows D and another Z. A teammate suggests killing all three and starting a second worker. How would you diagnose the states and recover without duplicate processing?
 
 ## Attempts
 
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
 | 2026-12-21 | [Q01](questions/Q01-boot-mount-order.md) | 7/10 | 65% | First attempt |
+| 2026-12-21 | [Q02](questions/Q02-ssh-key-rejection.md) | 6/10 | 55% | First attempt |
 
 ## Revision
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
 - [ ] Q01 | Verify filesystem identity, boot ordering and safe behavior when storage is absent.
+- [ ] Q02 | Interpret key rejection, check group policy and modes, verify independent login.
