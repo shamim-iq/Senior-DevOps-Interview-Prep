@@ -22,3 +22,7 @@ Credit for the three windows, recognizing I/O waits, rejecting CPU scaling and r
 ## 22 December 2026 | [Q05](questions/Q05-service-memory-limit.md) | 7/10 | 65% subjective estimate
 
 Credit for host versus service headroom, reclaimable cache, logs, systemctl edit and rejecting blind host changes. Deduct 0.75 for swap interpretation, 0.75 for describing the OOM killer as a status code, 1 for assuming the restart cause and 0.5 for missing verification. Retest failure-time evidence.
+
+## 22 December 2026 | [Q06](questions/Q06-deleted-logs.md) | 7/10 | 65% subjective estimate
+
+Credit for open descriptors, lsof, link semantics and conditional restart. Deductions of 0.5 for filesystem accounting, 0.75 for assuming reload works and missing verification, 0.5 for defaulting to migration, 0.75 for missing prevention and 0.5 for incomplete LVM expansion. No deduction for the incomplete ENOSPC evidence in the prompt. Linux-heavy SRE coaching score 6/10 excluded from average.

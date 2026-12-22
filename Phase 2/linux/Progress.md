@@ -4,16 +4,16 @@
 
 2026-12-18 through 2026-12-19 IST
 
-5 assessed | Average 6.5/10 | Subjective acceptance estimate 60% | Recovery verification needs retesting
+6 assessed | Average 6.58/10 | Subjective acceptance estimate 60.83% | Recovery verification needs retesting
 
-## Minimum coverage (5/8)
+## Minimum coverage (6/8)
 
 - [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
 - [x] ✅ 2026-12-18 | [Q02](questions/Q02-ssh-key-rejection.md) | Users, permissions and SSH
 - [x] ✅ 2026-12-18 | [Q03](questions/Q03-payment-worker.md) | Processes, signals and scheduling
 - [x] ✅ 2026-12-18 | [Q04](questions/Q04-load-ebs-nfs.md) | CPU load and I/O waits
 - [x] ✅ 2026-12-19 | [Q05](questions/Q05-service-memory-limit.md) | Memory pressure and OOM
-- [ ] 2026-12-19 | Q06 | Disk usage, inodes and open files
+- [x] ✅ 2026-12-19 | [Q06](questions/Q06-deleted-logs.md) | Disk usage, inodes and open files
 - [ ] 2026-12-19 | Q07 | DNS, sockets and firewall
 - [ ] 2026-12-19 | Q08 | Cron, logs and rotation
 
@@ -38,7 +38,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q06. A log volume shows 98% used in df but du accounts for only half. A large log was deleted while the API was running. How would you distinguish open deleted files from inode exhaustion, recover safely and prevent recurrence?
+Q07. An API works on localhost but a remote client times out by hostname. How would you isolate DNS, routing, listener binding, firewall and TLS issues and verify private access safely?
 
 ## Attempts
 
@@ -49,6 +49,7 @@ Q06. A log volume shows 98% used in df but du accounts for only half. A large lo
 | 2026-12-21 | [Q03](questions/Q03-payment-worker.md) | 6.5/10 | 60% | First attempt |
 | 2026-12-21 | [Q04](questions/Q04-load-ebs-nfs.md) | 6/10 | 55% | First attempt |
 |   2026-12-22 | [Q05](questions/Q05-service-memory-limit.md) | 7/10 | 65% | First attempt |
+| 2026-12-22 | [Q06](questions/Q06-deleted-logs.md) | 7/10 | 65% | First attempt |
 
 ## Revision
 
@@ -59,3 +60,4 @@ Q06. A log volume shows 98% used in df but du accounts for only half. A large lo
 - [ ] Q03 | Retest zombie handling and safe payment recovery. Process limits remain unassessed.
 - [ ] Q04 | Retest load, b versus wa and EBS versus NFS under comparable traffic.
 - [ ] Q05 | Retest swap activity, OOM scope and peak-load verification.
+- [ ] Q06 | Retest LVM expansion, log reopening and capacity verification.
