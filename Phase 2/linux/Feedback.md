@@ -18,3 +18,7 @@ Credit for PID/PPID, all three state names, zombie exit status, delayed kill in 
 ## 21 December 2026 | [Q04](questions/Q04-load-ebs-nfs.md) | 6/10 | 55% subjective estimate
 
 Credit for the three windows, recognizing I/O waits, rejecting CPU scaling and renice, naming iostat and checking application latency. Deduct 1 for CPU-only load and counting tasks with wa, 1.5 for missing NFS evidence and incomplete device diagnosis, 1 for proposing cleanup without capacity evidence and 0.5 for incomplete recovery checks. No syntax penalty.
+
+## 22 December 2026 | [Q05](questions/Q05-service-memory-limit.md) | 7/10 | 65% subjective estimate
+
+Credit for host versus service headroom, reclaimable cache, logs, systemctl edit and rejecting blind host changes. Deduct 0.75 for swap interpretation, 0.75 for describing the OOM killer as a status code, 1 for assuming the restart cause and 0.5 for missing verification. Retest failure-time evidence.
