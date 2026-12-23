@@ -26,3 +26,7 @@ Credit for host versus service headroom, reclaimable cache, logs, systemctl edit
 ## 22 December 2026 | [Q06](questions/Q06-deleted-logs.md) | 7/10 | 65% subjective estimate
 
 Credit for open descriptors, lsof, link semantics and conditional restart. Deductions of 0.5 for filesystem accounting, 0.75 for assuming reload works and missing verification, 0.5 for defaulting to migration, 0.75 for missing prevention and 0.5 for incomplete LVM expansion. No deduction for the incomplete ENOSPC evidence in the prompt. Linux-heavy SRE coaching score 6/10 excluded from average.
+
+## 23 December 2026 | [Q07](questions/Q07-private-api-timeout.md) | 6.5/10 | 60% subjective estimate
+
+Credit for DNS, loopback versus wildcard binding, client egress, stateful security groups and certificate validity. Deduct 1 for missing listener and TCP evidence, 1 for broad firewall scope and missing return-path checks, 1 for using ping as HTTP verification and 0.5 for the cache detour and imprecise refusal diagnosis. Verification remains open.
