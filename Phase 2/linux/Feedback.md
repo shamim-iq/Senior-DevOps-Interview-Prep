@@ -30,3 +30,13 @@ Credit for open descriptors, lsof, link semantics and conditional restart. Deduc
 ## 23 December 2026 | [Q07](questions/Q07-private-api-timeout.md) | 6.5/10 | 60% subjective estimate
 
 Credit for DNS, loopback versus wildcard binding, client egress, stateful security groups and certificate validity. Deduct 1 for missing listener and TCP evidence, 1 for broad firewall scope and missing return-path checks, 1 for using ping as HTTP verification and 0.5 for the cache detour and imprecise refusal diagnosis. Verification remains open.
+
+## 27 December 2026 | [Q08](questions/Q08-cron-backup.md) | 6.5/10 | 60% subjective estimate
+
+Correctly identified gzip masking a failed dump, the purpose of $?, cron ownership, journal inspection and least privilege. Deduct 0.75 for missing identity and environment checks, 1 for incomplete exit semantics and failure handling, 0.75 for missing rotation diagnosis and 1 for missing restore proof. No bonus penalty.
+
+## Linux review
+
+Eight first attempts total 52.5/80, averaging 6.56/10. Mean subjective answer estimate 60.63%. All eight scenarios attempted, three of eight essential checks fully covered. No independent retests yet.
+
+Ready for a general DevOps screening with practice still needed for Linux incident rounds. Strongest areas were mount ordering, service memory limits and deleted open files. Least privilege recurred in Q02 and Q08. The largest gap is proving recovery, from fresh SSH login and duplicate-safe payment processing to remote HTTP and database restores. Prioritize those tests, then revisit blocked tasks versus CPU wait, OOM evidence, process limits, LVM and rotation. Q08 identified a misleading success signal but did not demonstrate recovery.

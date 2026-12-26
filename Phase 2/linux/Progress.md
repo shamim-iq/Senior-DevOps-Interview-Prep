@@ -4,9 +4,9 @@
 
 2026-12-18 through 2026-12-19 IST
 
-7 assessed | Average 6.57/10 | Subjective acceptance estimate 60.71% | Recovery verification needs retesting
+8 assessed | Average 6.56/10 | Mean subjective answer estimate 60.63% | Recovery verification needs retesting
 
-## Minimum coverage (7/8)
+## Minimum coverage (8/8)
 
 - [x] ✅ 2026-12-18 | [Q01](questions/Q01-boot-mount-order.md) | Boot, mounts and systemd
 - [x] ✅ 2026-12-18 | [Q02](questions/Q02-ssh-key-rejection.md) | Users, permissions and SSH
@@ -15,7 +15,7 @@
 - [x] ✅ 2026-12-19 | [Q05](questions/Q05-service-memory-limit.md) | Memory pressure and OOM
 - [x] ✅ 2026-12-19 | [Q06](questions/Q06-deleted-logs.md) | Disk usage, inodes and open files
 - [x] ✅ 2026-12-19 | [Q07](questions/Q07-private-api-timeout.md) | DNS, sockets and firewall
-- [ ] 2026-12-19 | Q08 | Cron, logs and rotation
+- [x] ✅ 2026-12-19 | [Q08](questions/Q08-cron-backup.md) | Cron, logs and rotation
 
 ## Interview plan for 19 December
 
@@ -34,11 +34,11 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 - [x] ✅ [Q05](questions/Q05-service-memory-limit.md) | Unexpected restarts, cache, available memory, swap and host versus cgroup OOM
 - [ ] Q06 | Failed writes, blocks, inodes, deleted open files, links, LVM and safe file operations
 - [x] ✅ [Q07](questions/Q07-private-api-timeout.md) | Local success and remote failure, DNS, routing, TCP listeners, firewall, TLS and HTTP
-- [ ] Q08 | Scheduled backup failure, cron environment, timers, shell pipelines, exit codes, logs and rotation
+- [ ] [Q08](questions/Q08-cron-backup.md) | Scheduled backup failure, cron environment, timers, shell pipelines, exit codes, logs and rotation
 
 ## Pending
 
-Q08. A nightly backup succeeds manually but cron reports success while the archive is empty. The command pipes a database dump into compression and the log stopped updating after rotation. How would you diagnose, recover and prove the backup is usable?
+Eight scenarios assessed. [Consolidated review](Feedback.md#linux-review) completed 27 December. Five essential checks remain partial. Continue with [Azure Q01](../azure/Progress.md#pending).
 
 ## Attempts
 
@@ -51,11 +51,12 @@ Q08. A nightly backup succeeds manually but cron reports success while the archi
 |   2026-12-22 | [Q05](questions/Q05-service-memory-limit.md) | 7/10 | 65% | First attempt |
 | 2026-12-22 | [Q06](questions/Q06-deleted-logs.md) | 7/10 | 65% | First attempt |
 | 2026-12-23 | [Q07](questions/Q07-private-api-timeout.md) | 6.5/10 | 60% | First attempt |
+| 2026-12-27 | [Q08](questions/Q08-cron-backup.md) | 6.5/10 | 60% | First attempt |
 
 ## Revision
 
 - [ ] Retest identified gaps independently
-- [ ] Review readiness and remaining gaps at the deadline
+- [x] ✅ [Readiness review](Feedback.md#linux-review) completed 27 December, eight days late
 - [ ] Q01 | Verify filesystem identity, boot ordering and safe behavior when storage is absent.
 - [ ] Q02 | Interpret key rejection, check group policy and modes, verify independent login.
 - [ ] Q03 | Retest zombie handling and safe payment recovery. Process limits remain unassessed.
@@ -63,3 +64,4 @@ Q08. A nightly backup succeeds manually but cron reports success while the archi
 - [ ] Q05 | Retest swap activity, OOM scope and peak-load verification.
 - [ ] Q06 | Retest LVM expansion, log reopening and capacity verification.
 - [ ] Q07 | Retest scoped rules, TCP evidence and remote HTTP validation.
+- [ ] Q08 | Retest cron identity and environment, pipeline failure propagation, rotation and a test restore. Timers unassessed.

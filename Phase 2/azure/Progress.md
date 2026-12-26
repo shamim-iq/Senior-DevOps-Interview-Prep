@@ -40,7 +40,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q01 planned, unasked. Your team must reproduce a QA environment in Azure with Terraform while protecting production. How would you organize resources and deployment access, and which parts did you personally implement?
+Q01 asked 27 December, awaiting answer. Your team must reproduce a QA environment in Azure with Terraform while protecting production. How would you organize resources and deployment access, and which parts did you personally implement? Explain how you would isolate Terraform state, verify the target before applying and substantiate any time savings.
 
 ## Attempts
 

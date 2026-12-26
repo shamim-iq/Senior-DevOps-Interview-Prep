@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-On 26 December finish [Linux Q08](linux/Progress.md#pending), consolidate the Linux assessment and proceed directly to [Azure](azure/Progress.md). [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+On 27 December the [Linux review](linux/Feedback.md#linux-review) closed the eight scenarios. [Azure Q01](azure/Progress.md#pending) is pending. [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 
@@ -31,7 +31,7 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 - [ ] 2026-12-16 | [RAG](rag/Progress.md) and [MCP](mcp/Progress.md)
 - [ ] 2026-12-17 | [Amazon Bedrock](bedrock/Progress.md)
 - [x] 2026-12-18 | [Linux Q01-Q04](linux/Progress.md#attempts) completed 21 December
-- [ ] 2026-12-19 | [Linux](linux/Progress.md)
+- [x] 2026-12-19 | [Linux Q05-Q08](linux/Progress.md#attempts) completed 27 December
 - [ ] 2026-12-20 | [AWS](aws/Progress.md)
 - [ ] 2026-12-21 | [AWS](aws/Progress.md)
 - [ ] 2026-12-22 | [AWS](aws/Progress.md)
@@ -56,12 +56,13 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 
 | Topic | Due | Days overdue | Remaining work | Finished |
 |---|---|---|---|---|
-| RAG and MCP | 16 Dec 2026 | 10 as of 26 Dec | RAG Q02 and Q03 assessed 19 Dec. RAG Q03.1, Q04-Q05 and MCP Q01-Q03 remain. | Open |
-| Bedrock | 17 Dec | 9 as of 26 Dec | Q01-Q04 | Open |
-| Linux | 19 Dec | 7 as of 26 Dec | Q01 through Q04 assessed 21 Dec. Q05 and Q06 assessed 22 Dec. Q07 assessed 23 Dec. Q08 remains | Open |
-| AWS | 22 Dec | 4 as of 26 Dec | Q01-Q12 pending | Open |
-| Docker | 24 Dec | 2 as of 26 Dec | Q01-Q08 deferred | Open |
-| Azure first day | 25 Dec | 1 as of 26 Dec | Q01-Q04 pending, block ends 27 Dec | Open |
+| RAG and MCP | 16 Dec 2026 | 11 as of 27 Dec | RAG Q02 and Q03 assessed 19 Dec. RAG Q03.1, Q04-Q05 and MCP Q01-Q03 remain. | Open |
+| Bedrock | 17 Dec | 10 as of 27 Dec | Q01-Q04 | Open |
+| Linux | 19 Dec | 8 as of 27 Dec | Q01 through Q04 assessed 21 Dec. Q05 and Q06 assessed 22 Dec. Q07 assessed 23 Dec. Q08 assessed 27 Dec. Five essential checks remain partial. | Scenarios complete |
+| AWS | 22 Dec | 5 as of 27 Dec | Q01-Q12 pending | Open |
+| Docker | 24 Dec | 3 as of 27 Dec | Q01-Q08 deferred | Open |
+| Azure first day | 25 Dec | 2 as of 27 Dec | Q01-Q04 pending, block ends 27 Dec | Open |
+| Azure second day | 26 Dec | 1 as of 27 Dec | Q05-Q08 pending | Open |
 
 ## Final review
 
