@@ -40,4 +40,6 @@ No question issued. Next local number is Q01.
 
 ## Recent interview practice
 
+Q06 and Q08 revision material — [Expand and Contract with Flyway](Expand-and-Contract.md) (unassessed).
+
 Use [the shared checklist](../Interview-Questions.md) for T1-T3 at Q02, F1-F3 during deployment, D1-D4 and F4-F6 at Q06 and Q08. Check existing evidence first and ask only outstanding points or targeted retests.

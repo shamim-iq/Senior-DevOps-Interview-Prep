@@ -12,6 +12,8 @@ When asked, append the question ID and date. After evaluation, tick each assesse
 
 ## Database migration and rollback
 
+Review [Expand and Contract with Flyway](cicd/Expand-and-Contract.md) for D1–D4 and F1–F3, F5–F6. This reference carries no score.
+
 - [ ] D1 A release fails after changing the schema and accepting writes. How do you roll back the application without losing data?
 - [ ] D2 How does Expand and Contract keep old and new releases compatible?
 - [ ] D3 How do you keep old and new columns consistent during backfill and live writes?
