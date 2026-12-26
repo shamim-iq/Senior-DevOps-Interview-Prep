@@ -51,3 +51,7 @@ Q01 planned, unasked. Your team must reproduce a QA environment in Azure with Te
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+
+## Recent interview practice
+
+Use [the shared checklist](../Interview-Questions.md) for T1-T3 and D1-D4 where relevant to Q09 pipeline gates and rollback. Check existing evidence first and ask only outstanding points or targeted retests.

@@ -36,3 +36,7 @@ No question issued. Next local number is Q01.
 ## Related evidence
 
 [RAG Q01](../rag/questions/Q01-bedrock-runbooks.md) covered the runbook architecture and proposed tool integration. Clarify model, agent and tool responsibilities during dedicated practice. Separate score N/A.
+
+## Recent interview practice
+
+Use [the shared checklist](../Interview-Questions.md) for R1-R7 during Knowledge Base scaling and throttling. Check existing evidence first and ask only outstanding points or targeted retests.

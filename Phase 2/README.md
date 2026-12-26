@@ -67,3 +67,7 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 
 - [ ] Review all topic records and outstanding weaknesses.
 - [ ] Confirm successful completion before resuming daily Python practice.
+
+## Recent interview questions
+
+Before selecting a scenario, review [the 21 interview points](Interview-Questions.md) and the topic tracker. Integrate open points into realistic scenarios, preserve pending questions and link evaluated answers once across topics.

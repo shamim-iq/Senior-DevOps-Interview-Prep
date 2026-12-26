@@ -37,3 +37,7 @@ No question issued. Next local number is Q01.
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+
+## Recent interview practice
+
+Use [the shared checklist](../Interview-Questions.md) for T1-T3 at Q02, F1-F3 during deployment, D1-D4 and F4-F6 at Q06 and Q08. Check existing evidence first and ask only outstanding points or targeted retests.

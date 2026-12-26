@@ -37,3 +37,7 @@ No question issued. Next local number is Q01.
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
+
+## Recent interview practice
+
+Use [the shared checklist](../Interview-Questions.md) for T1-T3 during plan review and pipeline security. Check existing evidence first and ask only outstanding points or targeted retests.

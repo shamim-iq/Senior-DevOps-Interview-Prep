@@ -75,3 +75,7 @@ All four attempts average 7.5/10 and 70% subjective acceptance.
 - [ ] Retest application instructions, freshness and fine-tuning criteria independently.
 - [ ] Q02 | Retest extraction, parent boundaries and measured warning recovery independently.
 - [ ] Q03 | Retest ranked retrieval evidence, dimensions and score cutoffs.
+
+## Recent interview practice
+
+Use [the shared checklist](../Interview-Questions.md) for R1-R7 as focused Q04 follow-ups on ingestion bursts and query load. Check existing evidence first and ask only outstanding points or targeted retests.
