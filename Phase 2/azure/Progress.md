@@ -6,6 +6,12 @@
 
 0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
 
+## Interview approach agreed 26 December
+
+After Linux Q08 and its consolidated review, start Azure Q01. AWS is the primary background. Ask one realistic Azure scenario at a time. Lead feedback with a short table comparing the Azure service, closest AWS equivalent and the important operational difference. Use diagrams when helpful. Test Azure-native implementation decisions for Azure DevOps roles. Record personal ownership, team contributions and hypothetical designs separately.
+
+Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
+
 ## Minimum coverage (0/12)
 
 - [ ] 2026-12-25 | Q01 | Subscriptions, resource groups and governance
@@ -21,15 +27,20 @@
 - [ ] 2026-12-27 | Q11 | Azure Monitor and Log Analytics
 - [ ] 2026-12-27 | Q12 | Regional recovery and cost
 
-## Essential checks (0/1)
+## Essential checks (0/6)
 
 Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
 
-- [ ] Azure SQL recovery and private connectivity
+- [ ] Q01 | Terraform modules, state separation, reviewed plans and evidence for time saved
+- [ ] Q02, Q08 | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
+- [ ] Q07 | Blob data access, private connectivity and recovery
+- [ ] Q09 | Azure Pipelines YAML, agents, artifacts, SAST, DAST, Trivy, approvals and Helm rollback
+- [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
+- [ ] Q12 | Azure SQL recovery and private connectivity
 
 ## Pending
 
-No question issued. Next local number is Q01.
+Q01 planned, unasked. Your team must reproduce a QA environment in Azure with Terraform while protecting production. How would you organize resources and deployment access, and which parts did you personally implement?
 
 ## Attempts
 
