@@ -4,17 +4,17 @@
 
 2026-12-25 through 2026-12-27 IST
 
-0 assessed | Average N/A | Acceptance estimate N/A | Readiness N/A
+1 assessed | Average 7.5/10 | Subjective acceptance 70% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
-After Linux Q08 and its consolidated review, start Azure Q01. AWS is the primary background. Ask one realistic Azure scenario at a time. Lead feedback with a short table comparing the Azure service, closest AWS equivalent and the important operational difference. Use diagrams when helpful. Test Azure-native implementation decisions for Azure DevOps roles. Record personal ownership, team contributions and hypothetical designs separately.
+AWS is the primary background. Ask one realistic Azure scenario at a time. Lead feedback with a short table comparing the Azure service, closest AWS equivalent and the important operational difference. Use diagrams when helpful. Test Azure-native implementation decisions for Azure DevOps roles. Record personal ownership, team contributions and hypothetical designs separately.
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (0/12)
+## Minimum coverage (1/12)
 
-- [ ] 2026-12-25 | Q01 | Subscriptions, resource groups and governance
+- [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [ ] 2026-12-25 | Q02 | Entra ID, RBAC and managed identity
 - [ ] 2026-12-25 | Q03 | VNets, routes and NSGs
 - [ ] 2026-12-25 | Q04 | Private endpoints and DNS
@@ -40,14 +40,17 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q01 asked 27 December, awaiting answer. Your team must reproduce a QA environment in Azure with Terraform while protecting production. How would you organize resources and deployment access, and which parts did you personally implement? Explain how you would isolate Terraform state, verify the target before applying and substantiate any time savings.
+Q02. A federated Azure DevOps pipeline deploys an App Service successfully. The running app gets HTTP 403 reading a private Blob container. A teammate proposes giving the pipeline subscription Owner. How would you identify the caller, diagnose the failure and verify a least-privilege fix?
 
 ## Attempts
 
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
+| 2026-12-27 | [Q01](questions/Q01-environment-isolation.md) | 7.5/10 | 70% | First attempt |
 
 ## Revision
+
+- [ ] [Q01](questions/Q01-environment-isolation.md) | Retest state isolation, target checks and personal delivery evidence.
 
 - [ ] Retest identified gaps independently
 - [ ] Review readiness and remaining gaps at the deadline
