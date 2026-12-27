@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-2 assessed | Average 7.5/10 | Subjective acceptance 70% | Overall readiness pending
+3 assessed | Average 7.33/10 | Subjective acceptance 68.33% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,11 +12,11 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (2/12)
+## Minimum coverage (3/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
-- [ ] 2026-12-25 | Q03 | VNets, routes and NSGs
+- [x] ✅ 2026-12-25 | [Q03](questions/Q03-vnet-routing.md) | VNets, routes and NSGs
 - [ ] 2026-12-25 | Q04 | Private endpoints and DNS
 - [ ] 2026-12-26 | Q05 | Load Balancer and Application Gateway
 - [ ] 2026-12-26 | Q06 | VMs, scale sets and zones
@@ -40,7 +40,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q03. After a route table change, an application VM in one Azure subnet times out connecting to a database VM on TCP 5432 in another subnet of the same VNet. A peer in the database subnet still connects. How would you isolate the fault, fix it safely and verify recovery?
+Q04. Blob public network access is disabled. The same managed identity reads blobs from a VM in the private endpoint VNet but fails from a peered VNet. The standard Blob hostname resolves to a private IP on the first VM and a public IP on the second. How would you diagnose, fix and verify private access without reopening public access?
 
 ## Attempts
 
@@ -48,8 +48,11 @@ Q03. After a route table change, an application VM in one Azure subnet times out
 |---|---|---|---|---|
 | 2026-12-27 | [Q01](questions/Q01-environment-isolation.md) | 7.5/10 | 70% | First attempt |
 | 2026-12-27 | [Q02](questions/Q02-app-service-blob-access.md) | 7.5/10 | 70% | First attempt |
+| 2026-12-27 | [Q03](questions/Q03-vnet-routing.md) | 7/10 | 65% | First attempt |
 
 ## Revision
+
+- [ ] [Q03](questions/Q03-vnet-routing.md) | Retest route selection, effective rules and proof of application recovery.
 
 - [ ] [Q02](questions/Q02-app-service-blob-access.md) | Verify caller, scope data permissions and prove recovery in Q08.
 

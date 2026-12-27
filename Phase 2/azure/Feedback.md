@@ -21,3 +21,12 @@ Strong hierarchy, production isolation and distinct federated identities with sc
 | Storage Blob Data Reader on the container | s3:GetObject on required objects |
 
 Correct deployment versus runtime distinction, least privilege and identity lifecycles. Deduct 1 for missing caller evidence and recovery verification, 0.75 for missing the exact container data role and 0.75 for assigning application S3 access to the Beanstalk service role. Retest scope and credential selection in Q08.
+
+## 27 December 2026 | [Q03](questions/Q03-vnet-routing.md) | 7/10 | 65% subjective estimate
+
+| Azure | AWS | Key detail |
+|---|---|---|
+| VNet system route | VPC local route | Both provide internal routing by default. |
+| NSG on subnet or NIC | Security group on ENI | Both are stateful. AWS subnet NACLs are stateless. |
+
+Good Azure default routing, change correlation, NSG placement, statefulness and refusal to expose the database. Deduct 0.5 for AWS local routing, 0.75 for UDR selection, 1 for missing effective path and filtering evidence and 0.75 for missing recovery tests.
