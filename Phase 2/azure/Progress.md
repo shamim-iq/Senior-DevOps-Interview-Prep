@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-1 assessed | Average 7.5/10 | Subjective acceptance 70% | Overall readiness pending
+2 assessed | Average 7.5/10 | Subjective acceptance 70% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,10 +12,10 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (1/12)
+## Minimum coverage (2/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
-- [ ] 2026-12-25 | Q02 | Entra ID, RBAC and managed identity
+- [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
 - [ ] 2026-12-25 | Q03 | VNets, routes and NSGs
 - [ ] 2026-12-25 | Q04 | Private endpoints and DNS
 - [ ] 2026-12-26 | Q05 | Load Balancer and Application Gateway
@@ -32,7 +32,7 @@ Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure porti
 Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
 
 - [ ] Q01 | Terraform modules, state separation, reviewed plans and evidence for time saved
-- [ ] Q02, Q08 | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
+- [ ] [Q02](questions/Q02-app-service-blob-access.md), Q08 | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
 - [ ] Q07 | Blob data access, private connectivity and recovery
 - [ ] Q09 | Azure Pipelines YAML, agents, artifacts, SAST, DAST, Trivy, approvals and Helm rollback
 - [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
@@ -40,15 +40,18 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-Q02. A federated Azure DevOps pipeline deploys an App Service successfully. The running app gets HTTP 403 reading a private Blob container. A teammate proposes giving the pipeline subscription Owner. How would you identify the caller, diagnose the failure and verify a least-privilege fix?
+Q03. After a route table change, an application VM in one Azure subnet times out connecting to a database VM on TCP 5432 in another subnet of the same VNet. A peer in the database subnet still connects. How would you isolate the fault, fix it safely and verify recovery?
 
 ## Attempts
 
 | Date | Evidence | Score | Estimate | Recovery |
 |---|---|---|---|---|
 | 2026-12-27 | [Q01](questions/Q01-environment-isolation.md) | 7.5/10 | 70% | First attempt |
+| 2026-12-27 | [Q02](questions/Q02-app-service-blob-access.md) | 7.5/10 | 70% | First attempt |
 
 ## Revision
+
+- [ ] [Q02](questions/Q02-app-service-blob-access.md) | Verify caller, scope data permissions and prove recovery in Q08.
 
 - [ ] [Q01](questions/Q01-environment-isolation.md) | Retest state isolation, target checks and personal delivery evidence.
 

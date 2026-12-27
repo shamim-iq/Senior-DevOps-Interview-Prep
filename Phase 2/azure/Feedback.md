@@ -11,3 +11,13 @@
 | Resource group | No direct equivalent | Resources share a management scope and can share a lifecycle. |
 
 Strong hierarchy, production isolation and distinct federated identities with scoped RBAC. Deduct 1 for missing state separation and module wiring, 0.75 for missing target verification, 0.5 for no personal contribution or measurement evidence and 0.25 for assuming separate pipelines guarantee isolation. No deduction for choosing one subscription with scoped groups. No personal implementation or savings verified.
+
+## 27 December 2026 | [Q02](questions/Q02-app-service-blob-access.md) | 7.5/10 | 70% subjective estimate
+
+| Azure | AWS equivalent in this scenario |
+|---|---|
+| Federated service connection | GitHub Actions OIDC deployment role |
+| App Service managed identity | EC2 instance profile role on Elastic Beanstalk |
+| Storage Blob Data Reader on the container | s3:GetObject on required objects |
+
+Correct deployment versus runtime distinction, least privilege and identity lifecycles. Deduct 1 for missing caller evidence and recovery verification, 0.75 for missing the exact container data role and 0.75 for assigning application S3 access to the Beanstalk service role. Retest scope and credential selection in Q08.
