@@ -34,3 +34,13 @@ Good Azure default routing, change correlation, NSG placement, statefulness and 
 ## Deadline review, 28 December 2026
 
 Three of twelve assessed, averaging 7.33/10. Sound identity separation and least privilege. Retest deployment targets, runtime access and effective routes with recovery evidence. No independent retests yet. Overall readiness remains open. Resume Q04.
+
+## 28 December 2026 | [Q04](questions/Q04-private-endpoint-dns.md) | 8/10 | 75% subjective estimate
+
+| Azure | AWS comparison |
+|---|---|
+| Private Endpoint | Interface VPC endpoint with private IPs |
+| Private DNS zone linked to VNets | Route 53 private hosted zone associated with VPCs |
+| Storage service endpoint | Similar purpose to an S3 gateway endpoint, different configuration |
+
+Correct private NIC, AWS analogy, likely missing VNet link and endpoint reuse. Deduct 1.25 for assuming automatic service endpoints and internet routing, 0.25 for imprecise hostname handling and 0.5 for missing authenticated read verification. Better DNS and TCP testing than Q03. Application recovery remains unproven.
