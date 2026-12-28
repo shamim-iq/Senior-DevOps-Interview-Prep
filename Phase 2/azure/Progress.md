@@ -40,6 +40,8 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
+28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
+
 Q04. Blob public network access is disabled. The same managed identity reads blobs from a VM in the private endpoint VNet but fails from a peered VNet. The standard Blob hostname resolves to a private IP on the first VM and a public IP on the second. How would you diagnose, fix and verify private access without reopening public access?
 
 ## Attempts

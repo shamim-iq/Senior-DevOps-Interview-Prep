@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-28 December: [Terraform Q01](terraform/Progress.md#pending) is active. [Azure Q04](azure/Progress.md#pending) is pending. [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+28 December priority change. Continue from [Azure Q04](azure/Progress.md#pending) through Q12, cover outstanding essentials and consolidate readiness before resuming [Terraform Q01](terraform/Progress.md#pending). Keep original dates for overrun tracking. [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 
