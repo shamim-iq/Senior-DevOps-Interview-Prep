@@ -44,3 +44,13 @@ Three of twelve assessed, averaging 7.33/10. Sound identity separation and least
 | Storage service endpoint | Similar purpose to an S3 gateway endpoint, different configuration |
 
 Correct private NIC, AWS analogy, likely missing VNet link and endpoint reuse. Deduct 1.25 for assuming automatic service endpoints and internet routing, 0.25 for imprecise hostname handling and 0.5 for missing authenticated read verification. Better DNS and TCP testing than Q03. Application recovery remains unproven.
+
+## 28 December 2026 | [Q05](questions/Q05-application-gateway-probes.md) | 8/10 | 75% subjective estimate
+
+| Azure | AWS comparison | Use here |
+|---|---|---|
+| Load Balancer | NLB | TCP/UDP distribution |
+| Application Gateway | ALB | HTTPS termination and path routing |
+| Backend pool + backend settings | Target group (approximate) | Targets, upstream protocol, port and probe |
+
+Correct probe mismatch, path routing requirement, AWS comparisons, TLS and recovery through the Orders path. Deduct 1 for pool ownership and probe placement, 0.5 for blanket performance/security claims and WAF placement, 0.25 for ping and 0.25 for the AWS ALB absolute. Better application verification than Q04. Retest probe configuration independently.

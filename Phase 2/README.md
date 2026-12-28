@@ -2,7 +2,7 @@
 
 15 December 2026 through 7 January 2027 | 24 consecutive days | 11 blocks | 12 topics | IST
 
-28 December priority change. Continue from [Azure Q05](azure/Progress.md#pending) through Q12, cover outstanding essentials and consolidate readiness before resuming [Terraform Q01](terraform/Progress.md#pending). Keep original dates for overrun tracking. [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
+28 December priority change. Continue from [Azure Q06](azure/Progress.md#pending) through Q12, cover outstanding essentials and consolidate readiness before resuming [Terraform Q01](terraform/Progress.md#pending). Keep original dates for overrun tracking. [MCP Q01](mcp/Progress.md#pending) is deferred. Bedrock remains pending. [RAG](rag/Progress.md) paused at Q03.1. RAG and MCP share both opening days. Link shared evidence across topics without duplicating scores.
 
 ## Revision pace
 
@@ -62,8 +62,8 @@ Check each day after assessed practice for the scheduled topics. Link evidence a
 | AWS | 22 Dec | 6 as of 28 Dec | Q01-Q12 pending | Open |
 | Docker | 24 Dec | 4 as of 28 Dec | Q01-Q08 deferred | Open |
 | Azure first day | 25 Dec | 3 as of 28 Dec | Q01-Q03 assessed 27 Dec. Q04 assessed 28 Dec | Complete |
-| Azure second day | 26 Dec | 2 as of 28 Dec | Q05-Q08 pending | Open |
-| Azure final day | 27 Dec | 1 as of 28 Dec | Q09-Q12 pending. 4/12 assessed, resume at Q05. | Open |
+| Azure second day | 26 Dec | 2 as of 28 Dec | Q05 assessed 28 Dec. Q06-Q08 pending | Open |
+| Azure final day | 27 Dec | 1 as of 28 Dec | Q09-Q12 pending. 5/12 assessed, resume at Q06. | Open |
 
 ## Final review
 
