@@ -26,7 +26,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 ## Pending
 
-No question issued. Next local number is Q01.
+Q01 issued 28 December. A shared module plans a DR bucket in us-east-1 instead of us-west-2. The root defines aws.dr but the module call only sets source. CI runs terraform init -upgrade with no committed lock file and selects a different allowed AWS provider version. Explain both findings, fix the provider mapping and version workflow, and verify the target before approval.
 
 ## Attempts
 

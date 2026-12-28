@@ -30,3 +30,7 @@ Correct deployment versus runtime distinction, least privilege and identity life
 | NSG on subnet or NIC | Security group on ENI | Both are stateful. AWS subnet NACLs are stateless. |
 
 Good Azure default routing, change correlation, NSG placement, statefulness and refusal to expose the database. Deduct 0.5 for AWS local routing, 0.75 for UDR selection, 1 for missing effective path and filtering evidence and 0.75 for missing recovery tests.
+
+## Deadline review, 28 December 2026
+
+Three of twelve assessed, averaging 7.33/10. Sound identity separation and least privilege. Retest deployment targets, runtime access and effective routes with recovery evidence. No independent retests yet. Overall readiness remains open. Resume Q04.
