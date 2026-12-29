@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-6 assessed | Average 7.58/10 | Subjective acceptance 70.83% | Overall readiness pending
+7 assessed | Average 7.57/10 | Subjective acceptance 70.71% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,7 +12,7 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (6/12)
+## Minimum coverage (7/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
@@ -20,7 +20,7 @@ Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure porti
 - [x] ✅ 2026-12-25 | [Q04](questions/Q04-private-endpoint-dns.md) | Private endpoints and DNS
 - [x] ✅ 2026-12-26 | [Q05](questions/Q05-application-gateway-probes.md) | Load Balancer and Application Gateway
 - [x] ✅ 2026-12-26 | [Q06](questions/Q06-vmss-autoscaling.md) | VMs, scale sets and zones
-- [ ] 2026-12-26 | Q07 | Storage and backup
+- [x] ✅ 2026-12-26 | [Q07](questions/Q07-blob-recovery.md) | Storage and backup
 - [ ] 2026-12-26 | Q08 | Key Vault access
 - [ ] 2026-12-27 | Q09 | ACR and image delivery
 - [ ] 2026-12-27 | Q10 | AKS identity and networking
@@ -33,7 +33,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 - [ ] Q01 | Terraform modules, state separation, reviewed plans and evidence for time saved
 - [ ] [Q02](questions/Q02-app-service-blob-access.md), Q08 | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
-- [ ] Q07 | Blob data access, private connectivity and recovery
+- [ ] [Q07](questions/Q07-blob-recovery.md) | Blob data access, private connectivity and recovery
 - [ ] Q09 | Azure Pipelines YAML, agents, artifacts, SAST, DAST, Trivy, approvals and Helm rollback
 - [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
 - [ ] Q12 | Azure SQL recovery and private connectivity
@@ -42,7 +42,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
 
-Q07. A deployment overwrites a configuration blob and deletes another. Both versioning and seven-day blob soft delete were enabled beforehand. Other blobs have valid new writes. Private endpoint only, app identity read-only. How would you recover just those files, verify private authenticated reads and prevent recurrence? Compare AWS.
+Q08. A federated Azure DevOps pipeline deploys an App Service. Its runtime gets 403 ForbiddenByRbac on secret get from a private RBAC-enabled Key Vault. The app identity has Key Vault Reader. A teammate suggests giving the pipeline Key Vault Administrator and putting the secret in YAML. How would you diagnose, fix and verify without exposing secrets? Compare AWS.
 
 ## Attempts
 
@@ -54,14 +54,17 @@ Q07. A deployment overwrites a configuration blob and deletes another. Both vers
 | 2026-12-28 | [Q04](questions/Q04-private-endpoint-dns.md) | 8/10 | 75% | Partial verification improvement |
 | 2026-12-28 | [Q05](questions/Q05-application-gateway-probes.md) | 8/10 | 75% | Application path check improved |
 | 2026-12-29 | [Q06](questions/Q06-vmss-autoscaling.md) | 7.5/10 | 70% | First attempt |
+| 2026-12-29 | [Q07](questions/Q07-blob-recovery.md) | 7.5/10 | 70% | AWS-primary only. Azure coaching 6.5/10 excluded |
 
 ## Revision
+
+- [ ] [Q07](questions/Q07-blob-recovery.md) | Retest retention, scoped recovery permissions and authenticated private reads.
 
 - [ ] [Q06](questions/Q06-vmss-autoscaling.md) | Retest metric fallback, cooldown and zone loss capacity.
 
 - [ ] [Q05](questions/Q05-application-gateway-probes.md) | Retest listener, pool and probe configuration.
 
-- [ ] [Q04](questions/Q04-private-endpoint-dns.md) | Retest service endpoints and authenticated Blob reads in Q07.
+- [ ] [Q04](questions/Q04-private-endpoint-dns.md) | Service endpoints and authenticated Blob reads remain open after Q07.
 
 - [ ] [Q03](questions/Q03-vnet-routing.md) | Retest route selection, effective rules and proof of application recovery.
 

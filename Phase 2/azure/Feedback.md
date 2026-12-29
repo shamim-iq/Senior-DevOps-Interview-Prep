@@ -64,3 +64,13 @@ Correct probe mismatch, path routing requirement, AWS comparisons, TLS and recov
 | Zone-spanning deployment | ASG spanning multiple AZs |
 
 Correct ceiling diagnosis, ASG comparison, horizontal versus vertical scaling, multi-zone design and P95 check. Deduct 0.75 for default/minimum semantics, 1 for missing cooldown and scale-in controls, 0.5 for availability set mechanics and 0.25 for missing healthy capacity verification. Retest surviving capacity at Q12.
+
+## 29 December 2026 | [Q07](questions/Q07-blob-recovery.md) | AWS-primary 7.5/10 (70%) | Azure-specific 6.5/10 (60%)
+
+| Azure | AWS comparison |
+|---|---|
+| Storage account | No direct S3 equivalent. Groups storage services and settings. |
+| Blob container and blob | S3 bucket and object |
+| Blob versioning | S3 versioning, with different deletion semantics |
+
+Credit for selective promotion, redundancy versus backup, approvals and removing unnecessary delete access. Deduct 0.5 for mixing services with containers, 0.5 for the retention assumption, 0.5 for vague recovery authority and 1 for missing private authenticated verification. Azure coaching deducts a further 0.5 each for missing concrete role scope and version-specific recovery mechanics. Only the primary score and subjective estimate enter averages. Q04 recovery remains unproven.
