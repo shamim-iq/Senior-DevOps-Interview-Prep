@@ -93,3 +93,16 @@ Correct app identity and exact role, no hardcoding, good Event Grid and Function
 | Federated Azure DevOps service connection | CI assuming an IAM role via OIDC |
 
 Credit the final correction to copy the QA image, separate push/pull identities, private agents, Flyway gates and regional restraint. Deduct 1 for rollback before schema compatibility, 0.75 for digest semantics and missing pin, 0.75 for crash evidence, readiness and customer verification, 0.5 for release ownership and scan placement. Azure coaching deducts an additional 0.5 for incomplete YAML and artifact handling. Personal implementation remains unconfirmed. Retest D1 and D2.
+
+## 30 December 2026 | [Q10](questions/Q10-aks-pending-private-acr.md) | AWS-primary 7.5/10 (70%) | Azure coaching 7/10 (65%)
+
+| AKS | EKS comparison |
+|---|---|
+| Kubelet identity pulling from ACR | EC2 node IAM role pulling from ECR |
+| Private DNS zone and ACR private endpoint | Private DNS and ECR interface endpoints |
+
+Credit the correction to prioritize DNS, the shared VNet objection, scheduling versus pull distinction, CNI comparison and latency checks. No deduction for omitted scenario evidence. Deduct 1 for request semantics and missing pool ceiling action, 0.75 for inferring authorization from DNS and missing comparative tests, 0.5 for control plane placement and 0.25 for previous logs before startup. Azure coaching adds 0.5 for missing private endpoint data path verification.
+
+## Ten-question checkpoint
+
+75.5/100 across ten primary attempts. Strong identity separation, private access and incident prioritization. Q08 improved role selection and Q10 challenges incomplete DNS evidence. Retest request-based capacity, authenticated recovery and schema-safe rollback. Two scenarios remain before final review.

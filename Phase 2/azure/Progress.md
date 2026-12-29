@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-9 assessed | Average 7.56/10 | Subjective acceptance 70.56% | Overall readiness pending
+10 assessed | Average 7.55/10 | Subjective acceptance 70.5% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,7 +12,7 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (9/12)
+## Minimum coverage (10/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
@@ -23,7 +23,7 @@ Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure porti
 - [x] ✅ 2026-12-26 | [Q07](questions/Q07-blob-recovery.md) | Storage and backup
 - [x] ✅ 2026-12-26 | [Q08](questions/Q08-key-vault-access.md) | Key Vault access
 - [x] ✅ 2026-12-27 | [Q09](questions/Q09-aks-release-recovery.md) | ACR and image delivery
-- [ ] 2026-12-27 | Q10 | AKS identity and networking
+- [x] ✅ 2026-12-27 | [Q10](questions/Q10-aks-pending-private-acr.md) | AKS identity and networking
 - [ ] 2026-12-27 | Q11 | Azure Monitor and Log Analytics
 - [ ] 2026-12-27 | Q12 | Regional recovery and cost
 
@@ -35,7 +35,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 - [ ] [Q02](questions/Q02-app-service-blob-access.md), [Q08](questions/Q08-key-vault-access.md) | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
 - [ ] [Q07](questions/Q07-blob-recovery.md) | Blob data access, private connectivity and recovery
 - [ ] [Q09](questions/Q09-aks-release-recovery.md) | Azure Pipelines YAML, agents, artifacts, SAST, DAST, Trivy, approvals and Helm rollback
-- [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
+- [ ] [Q10](questions/Q10-aks-pending-private-acr.md), Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
 - [ ] Q12 | Azure SQL recovery and private connectivity
 
 ## AKS-focused cases agreed 29 December
@@ -55,7 +55,7 @@ Check outstanding essentials before the final review. Use relevant follow-ups fo
 
 28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
 
-Q10. Orders HPA grows from 6 to 16. Six ready, four Pending with Insufficient CPU, six on a new pool in ImagePullBackOff with ACR resolving publicly and timing out. Pool is at maximum. Diagnose both paths, distinguish identities, recover safely and verify zone headroom and cost.
+Q11. After a Helm release all 16 Orders pods are ready, CPU is 35%, traffic is steady and P95 rises from 200 ms to 2 s. Azure SQL CPU is 40%. How would you isolate the bottleneck using Azure Monitor, Container Insights, Log Analytics and traces, decide mitigation and verify recovery?
 
 ## Attempts
 
@@ -70,8 +70,11 @@ Q10. Orders HPA grows from 6 to 16. Six ready, four Pending with Insufficient CP
 | 2026-12-29 | [Q07](questions/Q07-blob-recovery.md) | 7.5/10 | 70% | AWS-primary only. Azure coaching 6.5/10 excluded |
 | 2026-12-29 | [Q08](questions/Q08-key-vault-access.md) | 8/10 | 75% | Q02 partial recovery. Azure coaching 7/10 excluded |
 | 2026-12-29 | [Q09](questions/Q09-aks-release-recovery.md) | 7/10 | 65% | Azure coaching 6.5/10 excluded |
+| 2026-12-30 | [Q10](questions/Q10-aks-pending-private-acr.md) | 7.5/10 | 70% | Azure coaching 7/10 excluded |
 
 ## Revision
+
+- [ ] [Q10](questions/Q10-aks-pending-private-acr.md) | Retest pool ceiling, requests and authenticated pull evidence.
 
 - [ ] [Q09](questions/Q09-aks-release-recovery.md) | Retest digest evidence, rollback compatibility, YAML gates and customer verification.
 
