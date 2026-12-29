@@ -74,3 +74,13 @@ Correct ceiling diagnosis, ASG comparison, horizontal versus vertical scaling, m
 | Blob versioning | S3 versioning, with different deletion semantics |
 
 Credit for selective promotion, redundancy versus backup, approvals and removing unnecessary delete access. Deduct 0.5 for mixing services with containers, 0.5 for the retention assumption, 0.5 for vague recovery authority and 1 for missing private authenticated verification. Azure coaching deducts a further 0.5 each for missing concrete role scope and version-specific recovery mechanics. Only the primary score and subjective estimate enter averages. Q04 recovery remains unproven.
+
+## 29 December 2026 | [Q08](questions/Q08-key-vault-access.md) | AWS-primary 8/10 (75%) | Azure-specific 7/10 (65%)
+
+| Key Vault object | AWS counterpart |
+|---|---|
+| Secret | Secrets Manager |
+| Cryptographic key | KMS |
+| TLS certificate | Certificate Manager (ACM) |
+
+Correct app identity and exact role, no hardcoding, good Event Grid and Functions direction. Deduct 0.5 for missing Reader/Officer distinctions, 1 for rotation continuity and 0.5 for missing fresh DB verification. Secondary coaching deducts 0.5 each for missing explicit runtime retrieval and caller/scope checks. Q02 role selection improved. Verification remains open. Only primary scores enter averages.

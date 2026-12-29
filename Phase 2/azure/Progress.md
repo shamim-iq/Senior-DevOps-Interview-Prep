@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-7 assessed | Average 7.57/10 | Subjective acceptance 70.71% | Overall readiness pending
+8 assessed | Average 7.63/10 | Subjective acceptance 71.25% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,7 +12,7 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (7/12)
+## Minimum coverage (8/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
@@ -21,7 +21,7 @@ Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure porti
 - [x] ✅ 2026-12-26 | [Q05](questions/Q05-application-gateway-probes.md) | Load Balancer and Application Gateway
 - [x] ✅ 2026-12-26 | [Q06](questions/Q06-vmss-autoscaling.md) | VMs, scale sets and zones
 - [x] ✅ 2026-12-26 | [Q07](questions/Q07-blob-recovery.md) | Storage and backup
-- [ ] 2026-12-26 | Q08 | Key Vault access
+- [x] ✅ 2026-12-26 | [Q08](questions/Q08-key-vault-access.md) | Key Vault access
 - [ ] 2026-12-27 | Q09 | ACR and image delivery
 - [ ] 2026-12-27 | Q10 | AKS identity and networking
 - [ ] 2026-12-27 | Q11 | Azure Monitor and Log Analytics
@@ -32,7 +32,7 @@ Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure porti
 Assess within scheduled scenarios or add a focused follow-up. Link each demonstrated aspect to its answer.
 
 - [ ] Q01 | Terraform modules, state separation, reviewed plans and evidence for time saved
-- [ ] [Q02](questions/Q02-app-service-blob-access.md), Q08 | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
+- [ ] [Q02](questions/Q02-app-service-blob-access.md), [Q08](questions/Q08-key-vault-access.md) | Azure DevOps service connections, pipeline identity, RBAC scope and secrets
 - [ ] [Q07](questions/Q07-blob-recovery.md) | Blob data access, private connectivity and recovery
 - [ ] Q09 | Azure Pipelines YAML, agents, artifacts, SAST, DAST, Trivy, approvals and Helm rollback
 - [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
@@ -42,7 +42,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
 
-Q08. A federated Azure DevOps pipeline deploys an App Service. Its runtime gets 403 ForbiddenByRbac on secret get from a private RBAC-enabled Key Vault. The app identity has Key Vault Reader. A teammate suggests giving the pipeline Key Vault Administrator and putting the secret in YAML. How would you diagnose, fix and verify without exposing secrets? Compare AWS.
+Q09. Azure Pipelines builds an image for QA, then rebuilds the same commit for production as latest. AKS runs a different digest and returns 5xx after Helm deployment. Design secure build, scans, artifact promotion, approvals, rollback and verification. Distinguish personal experience from proposals.
 
 ## Attempts
 
@@ -55,8 +55,11 @@ Q08. A federated Azure DevOps pipeline deploys an App Service. Its runtime gets 
 | 2026-12-28 | [Q05](questions/Q05-application-gateway-probes.md) | 8/10 | 75% | Application path check improved |
 | 2026-12-29 | [Q06](questions/Q06-vmss-autoscaling.md) | 7.5/10 | 70% | First attempt |
 | 2026-12-29 | [Q07](questions/Q07-blob-recovery.md) | 7.5/10 | 70% | AWS-primary only. Azure coaching 6.5/10 excluded |
+| 2026-12-29 | [Q08](questions/Q08-key-vault-access.md) | 8/10 | 75% | Q02 partial recovery. Azure coaching 7/10 excluded |
 
 ## Revision
+
+- [ ] [Q08](questions/Q08-key-vault-access.md) | Retest rotation overlap and fresh connection checks.
 
 - [ ] [Q07](questions/Q07-blob-recovery.md) | Retest retention, scoped recovery permissions and authenticated private reads.
 
@@ -68,7 +71,7 @@ Q08. A federated Azure DevOps pipeline deploys an App Service. Its runtime gets 
 
 - [ ] [Q03](questions/Q03-vnet-routing.md) | Retest route selection, effective rules and proof of application recovery.
 
-- [ ] [Q02](questions/Q02-app-service-blob-access.md) | Verify caller, scope data permissions and prove recovery in Q08.
+- [ ] [Q02](questions/Q02-app-service-blob-access.md) | Q08 improved role selection. Retest caller, scope and recovery.
 
 - [ ] [Q01](questions/Q01-environment-isolation.md) | Retest state isolation, target checks and personal delivery evidence.
 
