@@ -84,3 +84,12 @@ Credit for selective promotion, redundancy versus backup, approvals and removing
 | TLS certificate | Certificate Manager (ACM) |
 
 Correct app identity and exact role, no hardcoding, good Event Grid and Functions direction. Deduct 0.5 for missing Reader/Officer distinctions, 1 for rotation continuity and 0.5 for missing fresh DB verification. Secondary coaching deducts 0.5 each for missing explicit runtime retrieval and caller/scope checks. Q02 role selection improved. Verification remains open. Only primary scores enter averages.
+
+## 29 December 2026 | [Q09](questions/Q09-aks-release-recovery.md) | AWS-primary 7/10 (65%) | Azure-specific 6.5/10 (60%)
+
+| Azure | AWS comparison |
+|---|---|
+| AKS kubelet identity pulling from ACR | EKS EC2 node role pulling from ECR |
+| Federated Azure DevOps service connection | CI assuming an IAM role via OIDC |
+
+Credit the final correction to copy the QA image, separate push/pull identities, private agents, Flyway gates and regional restraint. Deduct 1 for rollback before schema compatibility, 0.75 for digest semantics and missing pin, 0.75 for crash evidence, readiness and customer verification, 0.5 for release ownership and scan placement. Azure coaching deducts an additional 0.5 for incomplete YAML and artifact handling. Personal implementation remains unconfirmed. Retest D1 and D2.
