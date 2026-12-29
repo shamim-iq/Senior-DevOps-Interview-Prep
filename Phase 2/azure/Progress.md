@@ -38,6 +38,19 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 - [ ] Q10, Q11 | AKS node pools, HPA, Cluster Autoscaler, Azure Monitor alerts and incident evidence
 - [ ] Q12 | Azure SQL recovery and private connectivity
 
+## AKS-focused cases agreed 29 December
+
+Use one production AKS service across Q09-Q12. In every case assess the cluster decision first, then connect release history, telemetry and recovery or cost to that decision. Give AKS operations the most time and weight. Ask one case at a time, with short follow-ups only for missing evidence. Preserve both role perspectives, AWS comparisons and personal ownership checks. Score each case once.
+
+| Case | Primary incident | Integrated follow-ups |
+|---|---|---|
+| Q09 | AKS returns 5xx after a Helm release with different QA and production digests | Running image evidence, Helm rollback, Azure Monitor recovery criteria and regional fallback decision. Cover Azure Repos, YAML stages/jobs/steps, hosted versus private agents, service connections, private ACR, artifacts, approvals, SonarQube SAST, Trivy and DAST. |
+| Q10 | New AKS node pool cannot start replicas under load | Separate scheduling, image pull and workload identities. Trace private DNS, subnet capacity, network rules and ACR access. Interpret HPA and Cluster Autoscaler events, safe rollout, zone headroom and cost. |
+| Q11 | AKS latency rises after a release despite healthy pods | Correlate pipeline and Helm history with Azure Monitor, Container Insights, Log Analytics, KQL, alerts and application traces. Distinguish node or pod saturation from Azure SQL latency. Justify rollback, scaling or failover and manage telemetry costs. |
+| Q12 | Regional outage affects AKS and Azure SQL | Set RTO/RPO and compare recovery costs. Restore AKS capacity, identities, private DNS and connectivity, ACR image availability, Helm release, SQL data consistency and traffic routing. Verify with monitoring and rehearse failback. |
+
+Check outstanding essentials before the final review. Use relevant follow-ups for prior gaps without repeating demonstrated skills. Keep Terraform paused.
+
 ## Pending
 
 28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
