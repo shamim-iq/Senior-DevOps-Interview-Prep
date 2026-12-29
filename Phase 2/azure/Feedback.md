@@ -54,3 +54,13 @@ Correct private NIC, AWS analogy, likely missing VNet link and endpoint reuse. D
 | Backend pool + backend settings | Target group (approximate) | Targets, upstream protocol, port and probe |
 
 Correct probe mismatch, path routing requirement, AWS comparisons, TLS and recovery through the Orders path. Deduct 1 for pool ownership and probe placement, 0.5 for blanket performance/security claims and WAF placement, 0.25 for ping and 0.25 for the AWS ALB absolute. Better application verification than Q04. Retest probe configuration independently.
+
+## 29 December 2026 | [Q06](questions/Q06-vmss-autoscaling.md) | 7.5/10 | 70% subjective estimate
+
+| Azure | AWS comparison |
+|---|---|
+| VM Scale Sets with Azure Monitor autoscale | EC2 Auto Scaling group with scaling policies |
+| Autoscale default | Metric fallback, unlike ASG desired capacity |
+| Zone-spanning deployment | ASG spanning multiple AZs |
+
+Correct ceiling diagnosis, ASG comparison, horizontal versus vertical scaling, multi-zone design and P95 check. Deduct 0.75 for default/minimum semantics, 1 for missing cooldown and scale-in controls, 0.5 for availability set mechanics and 0.25 for missing healthy capacity verification. Retest surviving capacity at Q12.

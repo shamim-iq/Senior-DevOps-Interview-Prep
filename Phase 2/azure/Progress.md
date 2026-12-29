@@ -4,7 +4,7 @@
 
 2026-12-25 through 2026-12-27 IST
 
-5 assessed | Average 7.6/10 | Subjective acceptance 71% | Overall readiness pending
+6 assessed | Average 7.58/10 | Subjective acceptance 70.83% | Overall readiness pending
 
 ## Interview approach agreed 26 December
 
@@ -12,14 +12,14 @@ AWS is the primary background. Ask one realistic Azure scenario at a time. Lead 
 
 Shamim_Senior_DevOps_SRE.pdf describes work across clouds. Probe the Azure portion of pipeline delivery, Terraform modules, AKS operations and scaling. Ask what the candidate actually changed in VNet, NSG, Blob Storage, RBAC and Azure Monitor. Verify the basis of claimed improvements. Do not attribute combined AWS/Azure or GitHub Actions/Azure DevOps totals to Azure alone. Treat additional services as scenario practice unless hands-on work is established.
 
-## Minimum coverage (5/12)
+## Minimum coverage (6/12)
 
 - [x] ✅ 2026-12-25 | [Q01](questions/Q01-environment-isolation.md) | Subscriptions, resource groups and governance
 - [x] ✅ 2026-12-25 | [Q02](questions/Q02-app-service-blob-access.md) | Entra ID, RBAC and managed identity
 - [x] ✅ 2026-12-25 | [Q03](questions/Q03-vnet-routing.md) | VNets, routes and NSGs
 - [x] ✅ 2026-12-25 | [Q04](questions/Q04-private-endpoint-dns.md) | Private endpoints and DNS
 - [x] ✅ 2026-12-26 | [Q05](questions/Q05-application-gateway-probes.md) | Load Balancer and Application Gateway
-- [ ] 2026-12-26 | Q06 | VMs, scale sets and zones
+- [x] ✅ 2026-12-26 | [Q06](questions/Q06-vmss-autoscaling.md) | VMs, scale sets and zones
 - [ ] 2026-12-26 | Q07 | Storage and backup
 - [ ] 2026-12-26 | Q08 | Key Vault access
 - [ ] 2026-12-27 | Q09 | ACR and image delivery
@@ -42,7 +42,7 @@ Assess within scheduled scenarios or add a focused follow-up. Link each demonstr
 
 28 December override. Finish Azure and consolidate feedback before returning to Terraform Q01.
 
-Q06. A stateless Orders VM scale set has four VMs in zone 1. During a spike, CPU stays at 90% for 15 minutes and instance count stays at four despite a matching five-minute rule above 70%. Autoscale minimum 2, default 4, maximum 4. A teammate suggests eight fixed VMs in the same zone. Diagnose, design resilient scaling and verify recovery without downtime. Compare AWS.
+Q07. A deployment overwrites a configuration blob and deletes another. Both versioning and seven-day blob soft delete were enabled beforehand. Other blobs have valid new writes. Private endpoint only, app identity read-only. How would you recover just those files, verify private authenticated reads and prevent recurrence? Compare AWS.
 
 ## Attempts
 
@@ -53,8 +53,11 @@ Q06. A stateless Orders VM scale set has four VMs in zone 1. During a spike, CPU
 | 2026-12-27 | [Q03](questions/Q03-vnet-routing.md) | 7/10 | 65% | First attempt |
 | 2026-12-28 | [Q04](questions/Q04-private-endpoint-dns.md) | 8/10 | 75% | Partial verification improvement |
 | 2026-12-28 | [Q05](questions/Q05-application-gateway-probes.md) | 8/10 | 75% | Application path check improved |
+| 2026-12-29 | [Q06](questions/Q06-vmss-autoscaling.md) | 7.5/10 | 70% | First attempt |
 
 ## Revision
+
+- [ ] [Q06](questions/Q06-vmss-autoscaling.md) | Retest metric fallback, cooldown and zone loss capacity.
 
 - [ ] [Q05](questions/Q05-application-gateway-probes.md) | Retest listener, pool and probe configuration.
 
